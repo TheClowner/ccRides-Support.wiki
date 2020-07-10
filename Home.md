@@ -6,7 +6,7 @@ Premium Spigot Plugin to add Funfair / Theme Park / Carnival Rides to your minec
 **Originally built for the [Clownercraft Network](https://clownercraft.net/)**
 
 ## Setup
-- [Basic Ride Setup](https://github.com/TheClowner/ccRides-Support/wiki/Setting-Up-A-Ride)
+- [Basic Ride Setup](https://github.com/TheClowner/ccRides-Support/wiki/Basic-Ride-Setup)
 - [PlaceholderAPI integration](https://github.com/TheClowner/ccRides-Support/wiki/Placeholders)
 - [Commands and Permissions](https://github.com/TheClowner/ccRides-Support/wiki/Commands-and-Permissions)
 
