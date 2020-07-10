@@ -1,0 +1,15 @@
+[Wiki Home](https://github.com/TheClowner/ccRides/wiki/)
+
+[Commands and Permissions](https://github.com/TheClowner/ccRides-Support/wiki/Commands-and-Permissions)
+* [Player Commands](https://github.com/TheClowner/ccRides-Support/wiki/Commands-and-Permissions#player-commands)
+* [Admin Commands](https://github.com/TheClowner/ccRides-Support/wiki/Commands-and-Permissions#admin-commands)
+
+[Ride Setup](https://github.com/TheClowner/ccRides-Support/wiki/Basic-Ride-Setup)
+
+[Placeholders](https://github.com/TheClowner/ccRides-Support/wiki/Placeholders)
+
+Available Rides:
+* [Carousel](https://github.com/TheClowner/ccRides-Support/wiki/Carousel)
+* [Chairswing](https://github.com/TheClowner/ccRides-Support/wiki/Chairswing)
+* [Ferris Wheel](https://github.com/TheClowner/ccRides-Support/wiki/Ferris-Wheel)
+* [Jets](https://github.com/TheClowner/ccRides-Support/wiki/Jets)
