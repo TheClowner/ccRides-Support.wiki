@@ -1,4 +1,4 @@
-[Wiki Home](https://github.com/TheClowner/ccRides/wiki/)
+[Wiki Home](https://github.com/TheClowner/ccRides-Support/wiki/)
 
 [Commands and Permissions](https://github.com/TheClowner/ccRides-Support/wiki/Commands-and-Permissions)
 * [Player Commands](https://github.com/TheClowner/ccRides-Support/wiki/Commands-and-Permissions#player-commands)
@@ -13,3 +13,5 @@ Available Rides:
 * [Chairswing](https://github.com/TheClowner/ccRides-Support/wiki/Chairswing)
 * [Ferris Wheel](https://github.com/TheClowner/ccRides-Support/wiki/Ferris-Wheel)
 * [Jets](https://github.com/TheClowner/ccRides-Support/wiki/Jets)
+* [Drop Tower](https://github.com/TheClowner/ccRides-Support/wiki/Drop-Tower)
+* [Teacups](https://github.com/TheClowner/ccRides-Support/wiki/Teacups)
