@@ -4,11 +4,11 @@ After installing the plugin, most of the setup can be done through commands.
 #### Create the new ride 
 `/rideadm create <rideName> <rideType>`  
 Each ride needs a unique name to identify it, this is used in other commands. Spaces are not allowed.  
-RideType will tab-complete the available options: `CAROUSEL`, `CHAIRSWING`, `FERRIS_WHEEL`, `JETS`  
+RideType will tab-complete the available options: `CAROUSEL`, `CHAIRSWING`, `FERRIS_WHEEL`, `JETS`, `DROP_TOWER` and `TEACUPS`  
 
 #### Set the base location
 The ride's seats are all calculated from a single position, this is the base location for the ride.   
-* _For CAROUSEL and JETS, this is the centre of the rotation at ground level._
+* _For CAROUSEL, JETS, DROP_TOWER and TEACUPS, this is the centre of the seats at ground level._
 * _For FERRIS_WHEEL, this is the centre of the wheel in the air._
 * _For CHAIRSWING, this is the centre of rotation at the top of the chains._
 
