@@ -15,3 +15,5 @@ Premium Spigot Plugin to add Funfair / Theme Park / Carnival Rides to your minec
 - [Chairswing](https://github.com/TheClowner/ccRides-Support/wiki/Chairswing) 
 - [Ferris Wheel](https://github.com/TheClowner/ccRides-Support/wiki/Ferris-Wheel)
 - [Jets](https://github.com/TheClowner/ccRides-Support/wiki/Jets)
+- [Drop Tower](https://github.com/TheClowner/ccRides-Support/wiki/Drop-Tower)
+- [Teacups](https://github.com/TheClowner/ccRides-Support/wiki/Teacups)
