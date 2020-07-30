@@ -9,6 +9,8 @@ Depending on your game version, there are two different ways to assign the model
 
 To get this to show up on a ride, set the following settings with `/rideadm [ridename] settings ...`   
 `CUSTOM_MODEL_ENABLED` - set this to true to make it use custom models.   
-`CUSTOM_MODEL_MATERIAL` will need to be the item  to use.   
-`CUSTOM_MODEL_DATA` will be the custom data given in the data pack.  
+`CUSTOM_MODEL_MATERIAL` - the item to use.   
+`CUSTOM_MODEL_DATA` - the custom data set in the resource pack.  
 And then reload the ride with `/rideadm [ridename] reload`
+
+The ride will then spawn armour stands with the specified item instead of minecarts for the seats. 
