@@ -58,7 +58,7 @@ Enable using custom item models from a resource pack for seats.
 [See the custom models wiki page for details on creating a resource pack.](https://github.com/TheClowner/ccRides-Support/wiki/CustomModels)
 
 **`CUSTOM_MODEL_MATERIAL`** Material  
-Default: `GOLDEN_PICKAXE`  
+Default: `GOLDEN_AXE`  
 Sets the material used for the custom models. This must be a valid material name from the Spigot API.   
 
 **`CUSTOM_MODEL_DATA`** int  
