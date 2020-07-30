@@ -8,7 +8,8 @@
 
 [Placeholders](https://github.com/TheClowner/ccRides-Support/wiki/Placeholders)
 
-Available Rides:
+Ride Settings:
+* [**Global Ride Settings**](https://github.com/TheClowner/ccRides-Support/wiki/Global-Ride-Settings)
 * [Carousel](https://github.com/TheClowner/ccRides-Support/wiki/Carousel)
 * [Chairswing](https://github.com/TheClowner/ccRides-Support/wiki/Chairswing)
 * [Ferris Wheel](https://github.com/TheClowner/ccRides-Support/wiki/Ferris-Wheel)
