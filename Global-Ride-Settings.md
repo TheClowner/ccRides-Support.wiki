@@ -1,4 +1,4 @@
-These are settings that can be applies to all ride types
+These are settings that can be applied to all ride types
 
 Setting types:  
 `Integer` = a whole number  
