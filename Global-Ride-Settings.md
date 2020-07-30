@@ -55,7 +55,7 @@ This may not work as expected with 1.16 clients due to a vanilla bug.
 **`CUSTOM_MODEL_ENABLED`** Boolean  
 Default: `false`  
 Enable using custom item models from a resource pack for seats.  
-[See the custom models wiki page for details on creating a resource pack.](https://github.com/TheClowner/ccRides-Support/wiki/CustomModels)
+[See the custom models wiki page for details on creating a resource pack.](https://github.com/TheClowner/ccRides-Support/wiki/Custom-Models)
 
 **`CUSTOM_MODEL_MATERIAL`** Material  
 Default: `GOLDEN_AXE`  
