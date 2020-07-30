@@ -9,7 +9,7 @@ Setting types:
 `Location` = In-game coordinates  
 
 #### Ride Settings
->>> Also see [Global Ride Settings](https://github.com/TheClowner/ccRides-Support/wiki/Global-Ride-Settings) for other settings.
+> Also see [Global Ride Settings](https://github.com/TheClowner/ccRides-Support/wiki/Global-Ride-Settings) for other settings.
 
 **`RADIUS`** Double  
 Default: `5.0`   
