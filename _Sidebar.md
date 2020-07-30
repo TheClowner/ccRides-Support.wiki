@@ -4,8 +4,10 @@
 * [Player Commands](https://github.com/TheClowner/ccRides-Support/wiki/Commands-and-Permissions#player-commands)
 * [Admin Commands](https://github.com/TheClowner/ccRides-Support/wiki/Commands-and-Permissions#admin-commands)
 
-[Ride Setup](https://github.com/TheClowner/ccRides-Support/wiki/Basic-Ride-Setup)   
+[Ride Setup](https://github.com/TheClowner/ccRides-Support/wiki/Basic-Ride-Setup)  
+ 
 [Placeholders](https://github.com/TheClowner/ccRides-Support/wiki/Placeholders)   
+
 [Custom Models](https://github.com/TheClowner/ccRides-Support/wiki/Custom-Models)   
 
 Ride Settings:
