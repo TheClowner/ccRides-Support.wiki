@@ -51,6 +51,7 @@ Set to false to have players exit at their seat position, rather than teleportin
 Default: `false`  
 Set to true to prevent players from being able to exit their seats during the ride.  
 This may not work as expected with 1.16 clients due to a vanilla bug.  
+Players will still be able to exit using the `/ride exit` command.   
 
 **`CUSTOM_MODEL_ENABLED`** Boolean  
 Default: `false`  
