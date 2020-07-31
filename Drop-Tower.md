@@ -51,3 +51,24 @@ False = seats form a single row
 **`AXIS`** Boolean  
 Default: `false`   
 Changes the direction which the row of seats faces
+
+
+> The options below are coming in v1.2.3
+**`ROTATE_IN_LIFT`** Boolean  
+Default: `false`   
+Enabled rotation while the seats are being lifted.  
+Only works when `RING`=`true`   
+
+**`ROTATE_IN_Hold`** Boolean  
+Default: `false`   
+Enabled rotation while the seats are held seats before the drop.  
+Only works when `RING`=`true`
+
+**`ROTATE_IN_DROP`** Boolean  
+Default: `false`   
+Enabled rotation while the seats are falling.   
+Only works when `RING`=`true`   
+
+**`ROTATE_TIME`** Integer  
+Default: `500`   
+The time, in ticks, for a full rotation.  
