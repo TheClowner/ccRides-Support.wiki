@@ -53,7 +53,7 @@ Default: `false`
 Changes the direction which the row of seats faces
 
 
-> The options below are coming in v1.2.3
+### New in v1.2.3
 
 **`ROTATE_IN_LIFT`** Boolean  
 Default: `false`   
