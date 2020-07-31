@@ -16,7 +16,7 @@ Default: `5.0`
 The radius of the seats, in blocks
 
 **`ROTATE_SPEED`** Integer  
-Default: `400`   
+Default: `250`   
 The number of server ticks per rotation when the ride is up to speed. 20 ticks = 1 second  
 
 **`RIDE_LENGTH`** Integer  
@@ -28,10 +28,10 @@ Default: `0.3`
 The number of rotations to take to get up to speed, or to slow down at the end  
 
 **`HEIGHT_VAR`** Double  
-Default: `0.0`   
+Default: `0.5`   
 The amount of +/- variation in height. 0 will keep the height static.  
 
 **`HEIGHT_SPEED`** Double  
-Default: `1.0`   
+Default: `2.5`   
 The rate at which the height changes.  
 1 = a full sine wave every rotation.  
