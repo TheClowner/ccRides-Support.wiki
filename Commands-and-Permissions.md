@@ -1,5 +1,7 @@
 # Player Commands
-**Player commands require the `ccrides.user` permission**
+**Player commands require the `ccrides.user` permission**  
+> If 'permissions.perRidePermission' enabled in config.yml, each ride will require it's own permission to use:  
+> `ccrides.ride.<rideName>` or `ccrides.ride.*` for all rides, otherwise only the user permission is needed to use the rides.  
 
 Command Aliases: `/ride` `/ccride` `/rides` `/ccrides`
 
@@ -11,6 +13,8 @@ Arguments: `<required>` `[optional]`
  * `/ride <name>` - ride a ride
  * `/ride exit` - exit the ride before it's finished
  * `/ride lq` - leave a queue
+
+> Note: You can also disable the player commands in the config. (requiring signs or `JOIN_BY_CART` to be used to join rides)
 
 # Admin Commands
 **All admin commands require the `ccrides.admin` permission**
@@ -37,9 +41,9 @@ Current available ride types: `CAROUSEL`, `CHAIRSWING`, `FERRIS_WHEEL`, `JETS`
 Delete a given ride and it's configs.
 
 #### `/rideadm linksign <ridename>`
-Allows you to link a sign to a ride. 
-After running the command, right click the sign to link.
-The sign will then allow users to join the ride when they click it.
+Allows you to link a sign to a ride.   
+After running the command, right click the sign to link.   
+The sign will then allow users to join the ride when they click it.   
 
 #### `/rideadm unlinksign`
 Unlink a sign. Right click the sign once you've run the command.
@@ -53,14 +57,23 @@ These commands allow you to change the settings for a single ride.
 #### `/rideadm <ridename> [info]`
 View all ride info, including it's current status and setting values.
 
-#### `/rideadm <ridename> reload`
-Reload a single ride from it's config. 
+#### `/rideadm <ridename> reload`  
+Reload a single ride from it's config.  
 *Note: All settings can be changed by commands, this is likely easier than editing the ride config*
+
+#### `/rideadm <ridename> start`
+Force a ride to start it's motion, regardless of whether it has riders or not. 
+
+#### `/rideadm <ridename> stop`
+Force a ride to immediately stop and reset it's motion.
 
 #### `/rideadm <ridename> <enable|disable>`
 Enable or Disable a ride.
 
-#### `/rideadm <ridename> setting <settingName> [value]`
-Change a single ride setting.
-The available settings change for each ride type, see their wiki pages for details.
+#### `/rideadm <ridename> setting <settingName> [value]`  
+Change a single ride setting.  
+The available settings change for each ride type, see their wiki pages for details.  
 
+#### `/ride <ridename> <all | playerName>`
+Force all players, or a single player to ride a ride.  
+Does not override permissions & cost, so only players who have permission and can afford the ride will be added.   
