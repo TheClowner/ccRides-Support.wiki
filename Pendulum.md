@@ -46,12 +46,12 @@ Higher values = stops the ride sooner
 Default: `1.0`   
 Adjusts the strength of gravity.       
         
-**`POWERED_SWINGS`** Integer
+**`POWERED_SWINGS`** Integer   
 Default: `10`   
 The number of swings to apply the power boost for.  
 After this the ride will begin to slow down and stop.    
 
-**`SHOW_ARM`** Boolean
+**`SHOW_ARM`** Boolean   
 Default: `true`   
 Enable or disable adding extra entities to represent the swinging arm.  
 
