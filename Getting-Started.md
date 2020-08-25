@@ -41,9 +41,9 @@ ccRides supplies several options for how to join a ride:
 * Using `/ride <name>` command
     > Players will need the `ccrides.user` permission in order to use the command
 * Using linked signs
-    > Use `/rideadm linksign <rideName>` and then click a sign to link a sign to a ride. 
-    > The text on the sign can be whatever you wish.
-* Join by clicking a seat
+    > Use `/rideadm linksign <rideName>` and then click a sign to link it to the ride.    
+    > The text on the sign can be whatever you wish.   
+* Join by clicking a minecart/seat
     > Enable this by setting `/rideadm <rideName> setting JOIN_BY_CART true`
 
 #### Exit Options
