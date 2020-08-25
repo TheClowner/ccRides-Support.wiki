@@ -1,5 +1,7 @@
 These are settings that can be applied to all ride types
 
+Use **`/rideadm <ridename> setting <settingName> [value]`** in order to set these settings.
+
 Setting types:  
 `Integer` = a whole number  
 `Double` = a decimal Number  
