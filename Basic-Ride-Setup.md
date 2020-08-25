@@ -1,3 +1,5 @@
+> # This guide is outdated, please read the [**Getting Started Guide**](https://github.com/TheClowner/ccRides-Support/wiki/Getting-Started) instead
+
 # Setting Up a Ride
 After installing the plugin, most of the setup can be done through commands. 
 
