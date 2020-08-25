@@ -11,6 +11,7 @@ The ride's seats are all calculated from a single position, this is the base loc
 * _For CAROUSEL, JETS, DROP_TOWER and TEACUPS, this is the centre of the seats at ground level._
 * _For FERRIS_WHEEL, this is the centre of the wheel in the air._
 * _For CHAIRSWING, this is the centre of rotation at the top of the chains._
+* _For PENDULUM, this is the centre of rotation at the top of the arm._
 
 Set this position with either `/rideadm <rideName> setting BASE_LOCATION` which will use your current position  
 or `/rideadm <rideName> setting BASE_LOCATION [x] [y] [z]` to set it to a specific block.  
