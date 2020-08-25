@@ -4,6 +4,8 @@
 * [Player Commands](https://github.com/TheClowner/ccRides-Support/wiki/Commands-and-Permissions#player-commands)
 * [Admin Commands](https://github.com/TheClowner/ccRides-Support/wiki/Commands-and-Permissions#admin-commands)
 
+[Getting Started](https://github.com/TheClowner/ccRides-Support/wiki/Getting-Started)
+
 [Ride Setup](https://github.com/TheClowner/ccRides-Support/wiki/Basic-Ride-Setup)  
  
 [Placeholders](https://github.com/TheClowner/ccRides-Support/wiki/Placeholders)   
