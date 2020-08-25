@@ -13,6 +13,8 @@ You can enable per ride permissions in the main config, meaning they'd need `ccr
 Admin commands all require the `ccrides.admin` permission. 
 ## Setting up a Ride
 To get a ride up and running, there are four main steps:
+> This will create a new ride with the ride type's default settings.
+> See the ride type's own Wiki page to see further customisation options.
 
 1. **Create your new ride with `/rideadm create <rideName> <rideType>`**   
 Available types are [CAROUSEL](https://github.com/TheClowner/ccRides-Support/wiki/Carousel), [CHAIRSWING](https://github.com/TheClowner/ccRides-Support/wiki/Chairswing), [DROP_TOWER](https://github.com/TheClowner/ccRides-Support/wiki/Drop_Tower), [FERRIS_WHEEL](https://github.com/TheClowner/ccRides-Support/wiki/Ferris-Wheel), [JETS](https://github.com/TheClowner/ccRides-Support/wiki/Jets), [PENDULUM](https://github.com/TheClowner/ccRides-Support/wiki/Pendulum), [TEACUPS](https://github.com/TheClowner/ccRides-Support/wiki/Teacups)
