@@ -25,7 +25,8 @@ The length of the ride, in number of rotations
 
 **`CHAIN_HEIGHT`** Double  
 Default: `5.0`   
-The length of the chains holding the seats
+The length of the chains holding the seats.   
+*Note: Setting this above 10 will cause the leads not to show.*
 
 **`ACCELERATE_LENGTH`** Double  
 Default: `1.0`   
