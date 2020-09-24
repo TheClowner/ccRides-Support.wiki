@@ -15,7 +15,8 @@ Setting types:
 
 **`ARM_LENGTH`** Double  
 Default: `4.0`   
-The length of each seat's 'arm' from the central section.
+The length of each seat's 'arm' from the central section.   
+*Note: Setting this above 10 will cause the leads not to show.*   
 
 **`CENTER_RADIUS`** Double  
 Default: `0`   
