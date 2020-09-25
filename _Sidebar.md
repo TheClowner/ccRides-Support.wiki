@@ -10,6 +10,8 @@
 
 [Custom Models](https://github.com/TheClowner/ccRides-Support/wiki/Custom-Models)   
 
+[Fast Passes and Queues](https://github.com/TheClowner/ccRides-Support/wiki/Fast-Passes-and-Queues)
+
 Ride Settings:
 * [**Global Ride Settings**](https://github.com/TheClowner/ccRides-Support/wiki/Global-Ride-Settings)
 * [Carousel](https://github.com/TheClowner/ccRides-Support/wiki/Carousel)
