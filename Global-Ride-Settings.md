@@ -55,6 +55,11 @@ Set to true to prevent players from being able to exit their seats during the ri
 This may not work as expected with 1.16 clients due to a vanilla bug.  
 Players will still be able to exit using the `/ride exit` command.   
 
+**`AUTO_START`** Boolean   
+Default: `true`   
+Enables or disables the automatic ride start system, meaning rides must be started by command.  
+> Note: You can disable this globally with the `enableAutoStart` option in config.yml.   
+
 **`CUSTOM_MODEL_ENABLED`** Boolean  
 Default: `false`  
 Enable using custom item models from a resource pack for seats.  
