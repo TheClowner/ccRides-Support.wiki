@@ -39,6 +39,6 @@ Setting types:
 |-----------------------------|--------------|---------------|----------------------------------------------------------------------------|
 | **`SHOW_ARM`**              | *Boolean*    | `true`        | Enable/Disable decorative support arms.                                    |
 | **`QUAD_ARM`**              | *Boolean*    | `true`        | Switches between 4 supports (corners) or a single support in the centre    |
-| **`ARM_MATERIAL`**          | *Material*   | `IRON_BARS` *or `IRON_FENCE` legacy* | The material to use for the decorative arm.         |
+| **`ARM_MATERIAL`**          | *Material*   | `LEVER`       | The material to use for the decorative arm.                                |
 | **`ARM_ENTITIES`**          | *Integer*    | `14`          | Sets how many entities to use along the arm.                               |
 | **`ARM_CUSTOM_MODEL_DATA`** | *Integer*    | `0`           | Sets the custom model data (1.14+) or durability value (1.13 only) for using a custom model as the arm entities. [See the custom models wiki page for details on creating a resource pack.](https://github.com/TheClowner/ccRides-Support/wiki/Custom-Models) |
