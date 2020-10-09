@@ -22,4 +22,4 @@ Ride Settings:
 * [Teacups](https://github.com/TheClowner/ccRides-Support/wiki/Teacups)
 * [Pendulum](https://github.com/TheClowner/ccRides-Support/wiki/Pendulum)
 * [Swing Ship](https://github.com/TheClowner/ccRides-Support/wiki/Swing-Ship)
-* [Star Flyer](https://github.com/TheClowner/ccRides-Support/wiki/Star-Flwer)
+* [Star Flyer](https://github.com/TheClowner/ccRides-Support/wiki/Star-Flyer)
