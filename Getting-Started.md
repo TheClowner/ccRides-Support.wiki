@@ -17,7 +17,7 @@ To get a ride up and running, there are four main steps:
 > See the ride type's own Wiki page to see further customisation options.
 
 1. **Create your new ride with `/rideadm create <rideName> <rideType>`**   
-Available types are [CAROUSEL](https://github.com/TheClowner/ccRides-Support/wiki/Carousel), [CHAIRSWING](https://github.com/TheClowner/ccRides-Support/wiki/Chairswing), [DROP_TOWER](https://github.com/TheClowner/ccRides-Support/wiki/Drop_Tower), [FERRIS_WHEEL](https://github.com/TheClowner/ccRides-Support/wiki/Ferris-Wheel), [JETS](https://github.com/TheClowner/ccRides-Support/wiki/Jets), [PENDULUM](https://github.com/TheClowner/ccRides-Support/wiki/Pendulum), [TEACUPS](https://github.com/TheClowner/ccRides-Support/wiki/Teacups)
+Available types are [CAROUSEL](https://github.com/TheClowner/ccRides-Support/wiki/Carousel), [CHAIRSWING](https://github.com/TheClowner/ccRides-Support/wiki/Chairswing), [DROP_TOWER](https://github.com/TheClowner/ccRides-Support/wiki/Drop_Tower), [FERRIS_WHEEL](https://github.com/TheClowner/ccRides-Support/wiki/Ferris-Wheel), [JETS](https://github.com/TheClowner/ccRides-Support/wiki/Jets), [PENDULUM](https://github.com/TheClowner/ccRides-Support/wiki/Pendulum), [TEACUPS](https://github.com/TheClowner/ccRides-Support/wiki/Teacups), [SWING_SHIP](https://github.com/TheClowner/ccRides-Support/wiki/Swing-Ship), [STAR_FLYER](https://github.com/TheClowner/ccRides-Support/wiki/Star-Flyer)
 
 2. **Set the base location of the ride with either**     
     - **`/rideadm <rideName> setting BASE_LOCATION`** to set to your current position.
