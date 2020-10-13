@@ -8,7 +8,7 @@ Setting types:
 `Boolean` = true/false  
 `Location` = In-game coordinates  
 
-##Ride Settings
+## Ride Settings
 > Also see [Global Ride Settings](https://github.com/TheClowner/ccRides-Support/wiki/Global-Ride-Settings) for other settings.
 #### Size and Seat Layout
 | Setting Name         | Type              | Default Value | Description                                                                  |
