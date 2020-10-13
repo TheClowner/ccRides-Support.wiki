@@ -8,34 +8,25 @@ Setting types:
 `Boolean` = true/false  
 `Location` = In-game coordinates  
 
-#### Ride Settings
+##Ride Settings
 > Also see [Global Ride Settings](https://github.com/TheClowner/ccRides-Support/wiki/Global-Ride-Settings) for other settings.
+#### Size and Seat Layout
+| Setting Name         | Type              | Default Value | Description                                                                  |
+|----------------------|-------------------|---------------|------------------------------------------------------------------------------|
+| **`RADIUS`**         | *Double, blocks*  | `5.0`         | The radius of the chain tops, in blocks.                                     |
+| **`CHAIN_HEIGHT`**   | *Double, blocks*  | `5.0`         | The length of the chains holding the seats. *Note: Setting this above 10 will cause the leads not to show.* |
+| **`MAX_SWING_ANGLE`**| *Double, degrees* | `30.0`        | The maximum angle that the seats can reach, in degrees.                       |
 
-**`RADIUS`** Double  
-Default: `5.0`   
-The radius of the chain tops, in blocks
+#### Ride Motion
+| Setting Name         | Type              | Default Value | Description                                                                  |
+|----------------------|-------------------|---------------|------------------------------------------------------------------------------|
+| **`ROTATE_SPEED`**   | *Integer*         | `150`         | The number of server ticks per rotation when the ride is up to speed. 20 ticks = 1 second |
+| **`RIDE_LENGTH`**    | *Integer*         | `6`           | The length of the ride, in number of rotations.                              |
+| **`ACCELERATE_LENGTH`** | *Double*       | `1.0`         | The number of rotations to take to get up to speed, or to slow down at the end. |
 
-**`ROTATE_SPEED`** Integer  
-Default: `150`   
-The number of server ticks per rotation when the ride is up to speed. 20 ticks = 1 second  
+#### Decoration
+| Setting Name         | Type              | Default Value | Description                                                                  |
+|----------------------|-------------------|---------------|------------------------------------------------------------------------------|
+| **`SHOW_LEADS`**     | *Boolean*         | `true`        | Show/hide the leads that represent chains.                                   |
 
-**`RIDE_LENGTH`** Integer  
-Default: `6`   
-The length of the ride, in number of rotations
 
-**`CHAIN_HEIGHT`** Double  
-Default: `5.0`   
-The length of the chains holding the seats.   
-*Note: Setting this above 10 will cause the leads not to show.*
-
-**`ACCELERATE_LENGTH`** Double  
-Default: `1.0`   
-The number of rotations to take to get up to speed, or to slow down at the end
-
-**`SHOW_LEADS`** Boolean  
-Default: `true`   
-Show/hide the leads that represent chains
-
-**`MAX_SWING_ANGLE`** Double  
-Default: `30.0`   
-The maximum angle that the seats can reach, in degrees
