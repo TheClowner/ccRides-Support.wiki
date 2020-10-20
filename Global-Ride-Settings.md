@@ -7,8 +7,8 @@ Setting types:
 `Double` = a decimal Number  
 `Boolean` = true/false  
 `Location` = In-game coordinates  
-`Material` = [Valid Block Material Name](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
-`Entity Type` = [Valid Entity Type Name](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html)
+`Material` = [Valid Block Material Name](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)    
+`Entity Type` = [Valid Entity Type Name](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html)    
 
 ## Ride Settings
 #### General
