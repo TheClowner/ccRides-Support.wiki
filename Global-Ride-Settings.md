@@ -8,6 +8,7 @@ Setting types:
 `Boolean` = true/false  
 `Location` = In-game coordinates  
 `Material` = [Valid Block Material Name](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
+`Entity Type` = [Valid Entity Type Name](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html)
 
 ## Ride Settings
 #### General
@@ -33,6 +34,7 @@ Setting types:
 #### Seat Models
 | Setting Name                | Type         | Default Value | Description                                                           |
 |-----------------------------|--------------|---------------|-----------------------------------------------------------------------|
+| **`SEAT_ENTITY_TYPE`**      | *Entity Type* | `MINECART`   | Changes the entity used as a ride's seat. [Must be a valid entity type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html). *This has no effect when custom models are enabled.    |
 | **`CUSTOM_MODEL_ENABLED`**  | *Boolean*    | `false`       | Enable using custom item models from a resource pack for seats.       | 
 | **`CUSTOM_MODEL_MATERIAL`** | *Material*   | `GOLDEN_AXE`  | Sets the material used for the custom models. This must be a valid material name from the Spigot API. |   
 | **`CUSTOM_MODEL_DATA`**     | *Integer*    | `0`           | Sets the custom model data (1.14+) or durability value (1.13 only) for the custom model. |
