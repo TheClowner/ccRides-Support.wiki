@@ -29,6 +29,7 @@ Setting types:
 | **`JOIN_AFTER_START`** | *Boolean*     | `false`       | Allow players to join the ride when it's already started.             | 
 | **`JOIN_BY_CART`**  | *Boolean*        | `false`       | Allows players to join the ride by clicking one of it's seats.        |
 | **`EXIT_TELEPORT`** | *Boolean*        | `true`        | Set to false to have players exit at their seat position, rather than teleporting to the exit. |
+| **`EXIT_TELEPORT_RUNNING`** | *Boolean* | `false`      | Teleports players to the exit location only if they leave while the ride is running. *`EXIT_TELEPORT` overrides this setting.* This is `true` by default on StarFlyer, SwingShip, Pendulum, FerrisWheel and DropTower rides. |
 | **`LOCK_IN_CART`**  | *Boolean*        | `false`       | Set to true to prevent players from being able to exit their seats during the ride. *This may not work as expected with 1.16 clients due to a vanilla bug. Players will still be able to exit using the `/ride exit` command.* |
  
 #### Seat Models
