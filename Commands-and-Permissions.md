@@ -79,11 +79,12 @@ Force all players, or a single player to ride a ride.
 Does not override permissions & cost, so only players who have permission and can afford the ride will be added.   
 
 ## Permissions List
-`ccRides.user` - General user permission. Allows use of `/ride`
-`ccRides.ride.[name]` - Permission to ride a single ride, if `perRidePermissions` is enabled in config.
-`ccRides.bypassPrice` - Bypasses the cost of all rides, allowing a player to ride for free.
-`ccRides.admin` - Access all admin commands
-
-`ccRides.fastpass` - See your fastpass balance
-`ccRides.fastpass.admin` - manage fastpasses
-`ccRides.fastpass.unlimited` - grant a user unlimited fastpasses
+| Permission            | Description                                                                     |
+|-----------------------|---------------------------------------------------------------------------------|
+| `ccRides.user`        | General user permission. Allows use of `/ride`                                  |
+| `ccRides.ride.[name]` | Permission to ride a single ride, if `perRidePermissions` is enabled in config. |
+| `ccRides.bypassPrice` | Bypasses the cost of all rides, allowing a player to ride for free.             |
+| `ccRides.admin`       | Access all admin commands.                                                      |
+| `ccRides.fastpass`    | See your fastpass balance.                                                      |
+| `ccRides.fastpass.admin` | Manage fastpasses.                                                           |
+| `ccRides.fastpass.unlimited` | Grant a user unlimited fastpasses.                                       |
