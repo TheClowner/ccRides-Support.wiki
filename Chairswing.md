@@ -25,8 +25,10 @@ Setting types:
 | **`ACCELERATE_LENGTH`** | *Double*       | `1.0`         | The number of rotations to take to get up to speed, or to slow down at the end. |
 
 #### Decoration
-| Setting Name         | Type              | Default Value | Description                                                                  |
-|----------------------|-------------------|---------------|------------------------------------------------------------------------------|
-| **`SHOW_LEADS`**     | *Boolean*         | `true`        | Show/hide the leads that represent chains.                                   |
-
-
+| Setting Name            | Type              | Default Value | Description                                                                  |
+|-------------------------|-------------------|---------------|------------------------------------------------------------------------------|
+| **`SHOW_LEAD_CHAINS`**  | *Boolean*         | `false`       | Show/hide the leads that represent chains.                                   |
+| **`SHOW_ITEM_CHAINS`**  | *Boolean*         | `true`        | Show/hide armor stands that represent chains.                                |
+| **`CHAIN_MATERIAL`**    | *Material*        | `LEVER`       | The item type to use on armor stand chains.                                  |
+| **`CHAIN_MODEL_DATA`**  | *Integer*         | `0`           | The custom model data to assign to the item. [See the custom models wiki page for more info.](https://github.com/TheClowner/ccRides-Support/wiki/Custom-Models) |
+|**`CHAIN_ENTITIES`**     | *Integer*         | `14`          | The number of armor stands to use for each chain.                            |                                  
