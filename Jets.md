@@ -42,10 +42,6 @@ The maximum angle each arm can reach, in degrees.
 Default: `0.2`   
 The amount each step of scroll will change the angle by, in degrees
 
-**`SHOW_LEADS`** Boolean  
-Default: `true`   
-Show/Hide the leads that represent the arms of the ride
-
 **`SHOW_BANNERS`** Boolean  
 Default: `true`   
 Show/Hide the decorative banners (wings) on each seat.
@@ -54,3 +50,13 @@ Show/Hide the decorative banners (wings) on each seat.
 **`DECOR_MATERIAL_EVEN`** Material  
 Default: `RED_BANNER`/`BLUE_BANNER`   
 The material to use for the decorative wings on each seat. Works best with Banners. 
+
+
+#### Decoration
+| Setting Name            | Type              | Default Value | Description                                                                  |
+|-------------------------|-------------------|---------------|------------------------------------------------------------------------------|
+| **`SHOW_LEAD_ARMS`**    | *Boolean*         | `false`       | Show/hide the leads that support each seat.                                  |
+| **`SHOW_ITEM_ARMS`**    | *Boolean*         | `true`        | Show/hide armor stand arms that support each seat.                           |
+| **`ARM_MATERIAL`**      | *Material*        | `IRON_BLOCK`  | The item type to use on armor stand arms.                                    |
+| **`ARM_MODEL_DATA`**    | *Integer*         | `0`           | The custom model data to assign to the item. [See the custom models wiki page for more info.](https://github.com/TheClowner/ccRides-Support/wiki/Custom-Models) |
+|**`ARM_ENTITIES`**       | *Integer*         | `10`          | The number of armor stands to use for each arm.                              |
