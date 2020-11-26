@@ -1,4 +1,15 @@
-These are settings that can be applied to all ride types
+# Global Ride Options
+These are settings that can be applied to all ride types. 
+> Each ride has it's own unique settings as well, you can see those on their individual wiki pages:    
+> [Carousel](https://github.com/TheClowner/ccRides-Support/wiki/Carousel) • 
+[Chairswing](https://github.com/TheClowner/ccRides-Support/wiki/Chairswing) • 
+[Ferris Wheel](https://github.com/TheClowner/ccRides-Support/wiki/Ferris-Wheel) • 
+[Jets](https://github.com/TheClowner/ccRides-Support/wiki/Jets) • 
+[Drop Tower](https://github.com/TheClowner/ccRides-Support/wiki/Drop-Tower) • 
+[Teacups](https://github.com/TheClowner/ccRides-Support/wiki/Teacups) • 
+[Pendulum](https://github.com/TheClowner/ccRides-Support/wiki/Pendulum) • 
+[Swing Ship](https://github.com/TheClowner/ccRides-Support/wiki/Swing-Ship) • 
+[Star Flyer](https://github.com/TheClowner/ccRides-Support/wiki/Star-Flyer)
 
 Use **`/rideadm <ridename> setting <settingName> [value]`** in order to set these settings.
 
