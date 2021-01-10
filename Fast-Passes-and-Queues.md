@@ -9,10 +9,10 @@ Passes can only be given by commands, or with an unlimited permission.
 
 ## Configuration
 
-The FastPass and FastQueue features can be enabled in ccRides' main `config.yml` by setting `Ride.Operation.Queue.enableFastQueue` to `true`
+The FastPass and FastQueue features can be enabled in ccRides' main `config.yml` by setting `Rides.Operation.Queue.enableFastQueue` to `true`
 
 ```yaml
-Ride:
+Rides:
   Operation:
     # Options for ride queues
     Queue:
