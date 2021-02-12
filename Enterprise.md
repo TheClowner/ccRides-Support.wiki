@@ -36,7 +36,7 @@ Setting types:
 | **`ARM_ENTITIES`**  | *Integer*        | `20`          | Sets how many entities to use along the arm. 2x `ARM_LENGTH` will prevent any gaps showing. |
 | **`ARM_CUSTOM_MODEL_DATA`** | *Integer* | `0`          | Sets the custom model data (1.14+) or durability value (1.13 only) for using a custom model as the arm entities. |
 | **`SHOW_SPOKES`**      | *Boolean*        | `true`        | Enable or disable adding extra entities to represent the spokes of the wheel. |
-| **`SPOKES_MATERIAL`**  | *Material*       | `IRON_BLOCK`  | Change the item used to make up the spokes.                              |
+| **`SPOKES_MATERIAL`**  | *Material*       | `CHAIN` (1.16+) or `LEVER` | Change the item used to make up the spokes.                              |
 | **`SPOKES_ENTITIES`**  | *Integer*        | `20`          | Sets how many entities to use along each spoke. 2x `RADIUS` will prevent any gaps showing. |
 | **`SPOKES_CUSTOM_MODEL_DATA`** | *Integer* | `0`          | Sets the custom model data (1.14+) or durability value (1.13 only) for using a custom model as the spokes entities. [See the custom models wiki page for details on creating a resource pack.](https://github.com/TheClowner/ccRides-Support/wiki/Custom-Models) |
 
