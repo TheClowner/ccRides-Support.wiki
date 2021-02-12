@@ -22,10 +22,10 @@ Setting types:
 #### Ride Motion
 | Setting Name        | Type             | Default Value | Description                                                           |
 |---------------------|------------------|---------------|-----------------------------------------------------------------------|
-| **`ROTATE_ACCELERATION`**| *Double*    | `0.4`         | The relative acceleration rate of the ride. 1.0 means that it will take `ROTATE_TIME` to accelerate from 0 to full speed. |
+| **`ROTATE_ACCELERATION`**| *Double*    | `0.4`         | The relative acceleration rate of the rotation. `1.0` means that it will take `ROTATE_TIME` to accelerate from 0 to full speed, `0.5` would take 2x `ROTATE_TIME` etc. |
 | **`ROTATE_TIME`**   | *Integer*        | `125`         | The time, in ticks, for a full rotation of the seats.                 |
-| **`ARM_MIN_ANGLE`** | *Double*         | `0.0`         | The lowest angle the arm can be at. Default is completely horizontal. |
-| **`ARM_MAX_ANGLE`** | *Double*         | `87.0`        | The highest angle the arm can be at. Default is nearly Vertical.      |
+| **`ARM_MIN_ANGLE`** | *Double*         | `0.0`         | The lowest angle the arm can be at. In Degrees. Default is completely horizontal. |
+| **`ARM_MAX_ANGLE`** | *Double*         | `87.0`        | The highest angle the arm can be at. In Degrees. Default is nearly Vertical.      |
 | **`ARM_ANGLE_SPEED`** | *Double*       | `0.2`         | How quickly the arm changes angle, in degrees per tick.               |
 
 #### Decoration
@@ -40,22 +40,23 @@ Setting types:
 | **`SPOKES_ENTITIES`**  | *Integer*        | `20`          | Sets how many entities to use along each spoke. 2x `RADIUS` will prevent any gaps showing. |
 | **`SPOKES_CUSTOM_MODEL_DATA`** | *Integer* | `0`          | Sets the custom model data (1.14+) or durability value (1.13 only) for using a custom model as the spokes entities. [See the custom models wiki page for details on creating a resource pack.](https://github.com/TheClowner/ccRides-Support/wiki/Custom-Models) |
 
-#### Ride Sequence
+### Ride Sequence
 | Setting Name        | Default Value                  | Description                                                           |
 |---------------------|--------------------------------|-----------------------------------------------------------------------|
 | **`SEQUENCE`**      | `3:350,6:750,4:500,1:350,0:0`  | Defines the sequence of motion the ride follows. Steps are separated by commas, with each step having two parts: The type (see table below) and the time in ticks, separated by a colon. (type1:time1). |
 
 > Note: The sequence set target speeds and angle, which the ride will start accelerating/decelerating towards. The `ROTATE_ACCELERATION` and `ARM_ANGLE_SPEED` dictate how fast it moves towards those targets. 
+> **Sequence time only defines when it moves to the next step, not how long it takes to do the current step.**
 
-| Sequence Step Type | Description                      |
-|--------------------|----------------------------------|
-| `1`                | Stop rotation.                   |
-| `2`                | Rotate at 50% speed. Forwards    |
-| `3`                | Rotate at 100% speed. Forwards   |
-| `4`                | Arm to min. angle                |
-| `5`                | Arm to 50% angle.                |
-| `6`                | Arm to max angle.                |
-| `7`                | Hold at current angle and speed  |
-| `8`                | Rotate at 50% speed. Reversed    |
-| `9`                | Rotate at 100% speed. Reversed   |
-| `0`                | Ride End.                        |
+| Sequence Step Type | Description                                              |
+|--------------------|----------------------------------------------------------|
+| `1`                | Slow and stop rotation.                                  |
+| `2`                | Accelerate/Decelerate to 50% rotation speed. Forwards    |
+| `3`                | Accelerate to 100% rotation speed. Forwards              |
+| `4`                | Move arm to min. angle                                   |
+| `5`                | Move arm to 50% angle.                                   |
+| `6`                | Move arm to max angle.                                   |
+| `7`                | Hold at current angle and speed                          |
+| `8`                | Accelerate/Decelerate to -50% rotation speed. (Reversed Direction)|
+| `9`                | Accelerate to -100% rotation speed. (Reversed Direction) |
+| `0`                | Stop Ride.                                               |
