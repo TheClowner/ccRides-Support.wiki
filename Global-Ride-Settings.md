@@ -9,7 +9,8 @@ These are settings that can be applied to all ride types.
 [Teacups](https://github.com/TheClowner/ccRides-Support/wiki/Teacups) • 
 [Pendulum](https://github.com/TheClowner/ccRides-Support/wiki/Pendulum) • 
 [Swing Ship](https://github.com/TheClowner/ccRides-Support/wiki/Swing-Ship) • 
-[Star Flyer](https://github.com/TheClowner/ccRides-Support/wiki/Star-Flyer)
+[Star Flyer](https://github.com/TheClowner/ccRides-Support/wiki/Star-Flyer) • 
+[Enterprise](https://github.com/TheClowner/ccRides-Support/wiki/Enterprise)
 
 Use **`/rideadm <ridename> setting <settingName> [value]`** in order to set these settings.
 
