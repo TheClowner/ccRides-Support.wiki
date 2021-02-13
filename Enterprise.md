@@ -64,6 +64,7 @@ Setting types:
 
 Some alternative sequence examples:
 > These are just some ideas, you can customise your sequence however you wish.
+
 | Sequence                       | Description                                              |
 |--------------------------------|----------------------------------------------------------|
 | `9:350,6:750,4:500,1:350,0:0`  | Same as default, but with rotation reversed.             |
