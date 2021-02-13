@@ -61,3 +61,12 @@ Setting types:
 | `8`                | Accelerate/Decelerate to -50% rotation speed. (Reversed Direction)|
 | `9`                | Accelerate to -100% rotation speed. (Reversed Direction) |
 | `0`                | Stop Ride.                                               |
+
+Some alternative sequence examples:
+> These are just some ideas, you can customise your sequence however you wish.
+| Sequence                       | Description                                              |
+|--------------------------------|----------------------------------------------------------|
+| `9:350,6:750,4:500,1:350,0:0`  | Same as default, but with rotation reversed.             |
+| `3:0,6:750,4:500,1:350,0:0`    | Accelerate rotation during lift phase.                   |
+| `3:350,6:500,9:800,4:500,1:350,0:0`  | Accelerate, lift, then reverse seat rotation before lowering. |
+| `6:450,3:500,4:500,1:350,0:0`  | Lift, then accelerate, then return to normal             |
