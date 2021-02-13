@@ -68,6 +68,6 @@ Some alternative sequence examples:
 | Sequence                       | Description                                              |
 |--------------------------------|----------------------------------------------------------|
 | `9:350,6:750,4:500,1:350,0:0`  | Same as default, but with rotation reversed.             |
-| `3:0,6:750,4:500,1:350,0:0`    | Accelerate rotation during lift phase.                   |
+| `3:0,6:1200,4:500,1:350,0:0`    | Accelerate rotation during lift phase.                   |
 | `3:350,6:500,9:800,4:500,1:350,0:0`  | Accelerate, lift, then reverse seat rotation before lowering. |
 | `6:450,3:500,4:500,1:350,0:0`  | Lift, then accelerate, then return to normal             |
