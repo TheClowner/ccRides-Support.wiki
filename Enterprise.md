@@ -1,4 +1,4 @@
-![Enterprise Ride](https://clownercraft.net/static/images/ccRides/enterprise.gif)
+![Enterprise Ride](https://clownercraft.net/static/images/ccRides/demo-gifs-v2/Enterprise.gif)
 > Upcoming in v1.6.0
 
 A ring of rotating seats, which is then lifted and rotated from a horizontal to near-vertical position.
