@@ -18,6 +18,7 @@ Setting types:
 | **`RADIUS`**        | *Double, blocks* | `5.0`         | The radius of the ring of seats, in blocks.                           |
 | **`ARM_LENGTH`**    | *Double, blocks* | `7.0`         | The length of the support arm (between base location and the centre of the ring of seats). |
 | **`AXIS`**          | *Boolean*        | `false`       | Changes the main direction of the swinging between the x or z axis. False is along the z axis, True is along the x axis. |
+| **`FLIP`**          | *Boolean*        | `false`       | Reverses the direction along given Axis that the ride faces. False = arm towards positive x or z. |
 
 #### Ride Motion
 | Setting Name        | Type             | Default Value | Description                                                           |
