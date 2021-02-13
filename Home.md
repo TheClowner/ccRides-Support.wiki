@@ -23,3 +23,4 @@ Premium Spigot Plugin to add Funfair / Theme Park / Carnival Rides to your minec
 - [Pendulum](https://github.com/TheClowner/ccRides-Support/wiki/Pendulum)
 - [Swing Ship](https://github.com/TheClowner/ccRides-Support/wiki/Swing-Ship)
 - [Star Flyer](https://github.com/TheClowner/ccRides-Support/wiki/Star-Flyer)
+- [Enterprise](https://github.com/TheClowner/ccRides-Support/wiki/Enterprise)
