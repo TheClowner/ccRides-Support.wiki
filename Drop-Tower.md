@@ -49,6 +49,15 @@ Setting types:
 | `10`               | Lower to 0% height, over the step time. (lowers at a constant speed, rather than accelerating)  |
 | `0`                | Stop Ride.                                               |
 
+Some alternative sequence examples:
+> These are just some ideas, you can customise your sequence however you wish.
+
+| Sequence                       | Description                                              |
+|--------------------------------|----------------------------------------------------------|
+| `5:0,3:500,8:40,6:0,9:40,4:0,9:20,0:0`  | Same as default, but with rotation during the lift         |
+| `1:250,9:20,4:0,9:20,2:400,9:20,4:0,9:20,3:500,9:20,8:40,9:40,4:0,9:20,0:0` | Three drops, increasing in size. |
+| `5:0,3:900,9:450,10:900,9:20,6:0,9:20,0:0` | Slowly lift, hold and then lower, with constant rotation. Emulates an observation tower. |
+
 #### Legacy Settings (Before Version 1.6.1)
 > These options are not available in newer version of ccRides, as they **are replaced by the `SEQUENCE` option above.**
 
