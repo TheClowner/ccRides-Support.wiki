@@ -10,6 +10,7 @@ Setting types:
 
 #### Ride Settings
 > Also see [Global Ride Settings](https://github.com/TheClowner/ccRides-Support/wiki/Global-Ride-Settings) for other settings.  
+
 | Setting Name      | Type      | Default Value | Description                                                            |
 |-|-|-|-|
 | **`CAPACITY`**    | Integer   | `16`          | *This differs to the global default* The number of seats on the ride.  |
