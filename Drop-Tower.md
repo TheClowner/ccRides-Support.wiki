@@ -30,10 +30,10 @@ Setting types:
 
 #### Ride Sequence
 > Added in v1.6.1
+
 | Setting Name        | Default Value                  | Description                                                           |
 |---------------------|--------------------------------|-----------------------------------------------------------------------|
 | **`SEQUENCE`**      | `3:500,8:40,9:40,4:0,9:20,0:0` | Defines the sequence of motion the ride follows. Steps are separated by commas, with each step having two parts: The type (see table below) and the time in ticks, separated by a colon. (type1:time1). |
-
 
 | Sequence Step Type | Description                                              |
 |--------------------|----------------------------------------------------------|
@@ -51,6 +51,7 @@ Setting types:
 
 #### Legacy Settings (Before Version 1.6.1)
 > These options are not available in newer version of ccRides, as they **are replaced by the `SEQUENCE` option above.**
+
 | Setting Name        | Type             | Default Value | Description                                                           |
 |---------------------|------------------|---------------|-----------------------------------------------------------------------|
 | **`LIFT_TIME`**     | Integer          | `400`         | The time taken to lift the seats, in ticks.                           |
