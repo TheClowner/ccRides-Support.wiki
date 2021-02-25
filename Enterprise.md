@@ -40,7 +40,7 @@ Setting types:
 | **`SPOKES_ENTITIES`**  | *Integer*        | `20`          | Sets how many entities to use along each spoke. 2x `RADIUS` will prevent any gaps showing. |
 | **`SPOKES_CUSTOM_MODEL_DATA`** | *Integer* | `0`          | Sets the custom model data (1.14+) or durability value (1.13 only) for using a custom model as the spokes entities. [See the custom models wiki page for details on creating a resource pack.](https://github.com/TheClowner/ccRides-Support/wiki/Custom-Models) |
 
-### Ride Sequence
+#### Ride Sequence
 | Setting Name        | Default Value                  | Description                                                           |
 |---------------------|--------------------------------|-----------------------------------------------------------------------|
 | **`SEQUENCE`**      | `3:350,6:750,4:500,1:350,0:0`  | Defines the sequence of motion the ride follows. Steps are separated by commas, with each step having two parts: The type (see table below) and the time in ticks, separated by a colon. (type1:time1). |
