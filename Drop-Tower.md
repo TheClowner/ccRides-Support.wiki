@@ -26,7 +26,7 @@ Setting types:
 |---------------------|------------------|---------------|-----------------------------------------------------------------------|
 | **`FALL_ACCELERATION`** | Double       | `0.1`         | The acceleration rate of the freefall drop. Blocks/tick per tick.     |
 | **`MAX_FALL_STEP`** | Double           | `1.2`         | The maximum speed of the fall, in blocks/tick.                        |
-| **`ROTATE_TIME`**   | Integer          | `500`         | The time, in ticks, for a full rotation.                              |
+| **`ROTATE_TIME`**   | Integer          | `500`         | The time, in ticks, for a full rotation. *Note: Rotation is started/stopped by the ride sequence. By default, there is no rotation.*                              |
 
 #### Ride Sequence
 > Added in v1.6.1
