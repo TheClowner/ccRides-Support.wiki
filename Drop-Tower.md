@@ -41,8 +41,8 @@ Setting types:
 | `2`                | Lift to 75% height, over the step time.                  |
 | `3`                | Lift to 100% height, over the step time.                 |
 | `4`                | Free fall Drop to 0%. Time is ignored for this step.     |
-| `5`                | Start Rotation (`RING=true` only)                        |
-| `6`                | Stop Rotation (`RING=true` only)                         |
+| `5`                | Stop Rotation (`RING=true` only)                        |
+| `6`                | Start Rotation (`RING=true` only)                         |
 | `7`                | Tilt seats to 0% (Horizontal)                            |
 | `8`                | Tilt seats to 100% (`LEAN_ANGLE`)                        |
 | `9`                | Hold                                                     |
@@ -54,9 +54,9 @@ Some alternative sequence examples:
 
 | Sequence                       | Description                                              |
 |--------------------------------|----------------------------------------------------------|
-| `5:0,3:500,8:40,6:0,9:40,4:0,9:20,0:0`  | Same as default, but with rotation during the lift         |
+| `6:0,3:500,8:40,5:0,9:40,4:0,9:20,0:0`  | Same as default, but with rotation during the lift         |
 | `1:250,9:20,4:0,9:20,2:400,9:20,4:0,9:20,3:500,9:20,8:40,9:40,4:0,9:20,0:0` | Three drops, increasing in size. |
-| `5:0,3:900,9:450,10:900,9:20,6:0,9:20,0:0` | Slowly lift, hold and then lower, with constant rotation. Emulates an observation tower. |
+| `6:0,3:900,9:450,10:900,9:20,5:0,9:20,0:0` | Slowly lift, hold and then lower, with constant rotation. Emulates an observation tower. |
 
 #### Legacy Settings (Before Version 1.6.1)
 > These options are not available in newer version of ccRides, as they **are replaced by the `SEQUENCE` option above.**
