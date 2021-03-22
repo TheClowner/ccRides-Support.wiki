@@ -41,12 +41,14 @@ Setting types:
 | `2`                | Lift to 75% height, over the step time.                  |
 | `3`                | Lift to 100% height, over the step time.                 |
 | `4`                | Free fall Drop to 0%. Time is ignored for this step.     |
-| `5`                | Stop Rotation (`RING=true` only)                        |
-| `6`                | Start Rotation (`RING=true` only)                         |
+| `5`                | Stop Rotation (`RING=true` only)                         |
+| `6`                | Start Rotation (`RING=true` only)                        |
 | `7`                | Tilt seats to 0% (Horizontal)                            |
 | `8`                | Tilt seats to 100% (`LEAN_ANGLE`)                        |
 | `9`                | Hold                                                     |
 | `10`               | Lower to 0% height, over the step time. (lowers at a constant speed, rather than accelerating)  |
+| `11`               | Free fall Drop to 25%. Time is ignored for this step.    |
+| `12`               | Free fall Drop to 50%. Time is ignored for this step.    |
 | `0`                | Stop Ride.                                               |
 
 Some alternative sequence examples:
