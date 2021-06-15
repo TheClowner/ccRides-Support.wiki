@@ -74,6 +74,9 @@ Enable or Disable a ride.
 Change a single ride setting.  
 The available settings change for each ride type, see their wiki pages for details.  
 
+####`/rideadm <ridename> ejectPlayer <playerName>`  
+Forcefully eject a player from a ride. End commands will not be run for players that are ejected this way.
+
 #### `/ride <ridename> <all | playerName>`
 Force all players, or a single player to ride a ride.  
 Does not override permissions & cost, so only players who have permission and can afford the ride will be added.   
