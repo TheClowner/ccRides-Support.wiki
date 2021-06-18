@@ -12,26 +12,11 @@ Setting types:
 #### Ride Settings
 > Also see [Global Ride Settings](https://github.com/TheClowner/ccRides-Support/wiki/Global-Ride-Settings) for other settings.
 
-**`RADIUS`** Double  
-Default: `5.0`   
-The radius of the chain tops, in blocks
-
-**`ROTATE_SPEED`** Integer  
-Default: `400`   
-The number of server ticks per rotation when the ride is up to speed. 20 ticks = 1 second  
-
-**`RIDE_LENGTH`** Integer  
-Default: `2`   
-The length of the ride, in number of rotations
-
-**`AXIS`** Boolean  
-Default: `false`   
-Define which direction the ride runs on, true for Z/Y, false for X/Y
-
-**`CART_WIDTH`** Integer  
-Default: `2`   
-The number of carts to place next to each other to form a single position.  
-Effectively makes the ferris wheel wider.  
-*NOTE: Ensure `CAPACITY` is divisible by `CART_WIDTH` to ensure every position has the same number of seats*
-
-
+| Setting Name          | Type             | Default Value | Description |
+|-----------------------|------------------|------------|--------------------------------|
+| **`RADIUS`**          | *Double*         | `5.0`      | The radius of the wheel, in blocks. |
+| **`ROTATE_SPEED`**    | *Integer*        | `400`      | The number of server ticks per rotation when the ride is up to speed. 20 ticks = 1 second. |
+| **`RIDE_LENGTH`**     | *Integer*        | `2`        | The length of the ride, in number of rotations. |
+| **`AXIS`**            | *Boolean*        | `false`    | Define which direction the ride runs on, true for Z/Y, false for X/Y. |
+| **`CART_WIDTH`**      | *Integer*        | `2`        | The number of carts to place next to each other to form a single position. Effectively makes the ferris wheel wider. *NOTE: Ensure `CAPACITY` is divisible by `CART_WIDTH` to ensure every position has the same number of seats* |
+| **`INVERT_ROTATION`** | *Boolean*        | `false`    | Reverses the rotation direction of the ride. |
