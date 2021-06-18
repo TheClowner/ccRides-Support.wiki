@@ -51,6 +51,12 @@ Unlink a sign. Right click the sign once you've run the command.
 #### `/rideadm list`
 See a list of all ride names
 
+#### `/rideadm enableall`
+Enable all rides on the server.
+
+#### `/rideadm disableall`
+Disable all rides on the server.
+
 ## Ride Specific commands
 These commands allow you to change the settings for a single ride.
 
