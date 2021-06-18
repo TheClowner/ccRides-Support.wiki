@@ -38,6 +38,8 @@ Setting types:
 | **`START_PLAYERS`** | *Integer*        | `1`           | The minimum number of players before the ride automatically starts.   |
 | **`START_DELAY`**   | *Integer*        | `15` seconds  | The time (in seconds) to wait after reaching minimum players to start the ride. |
 | **`AUTO_START`**    | *Boolean*        | `true`        | Enables or disables the automatic ride start system, meaning rides must be started by command. *Note: You can disable this globally with the `enableAutoStart` option in config.yml.*|  
+| **`AUTO_START_EMPTY`**    | *Boolean*        | `false`        | Whether the ride should automatically run, regardless of how many people are riding. |
+| **`AUTO_START_EMPTY_TIME`**    | *Integer*        | `300`        | How long to wait before starting the ride, if `AUTO_START_EMPTY` is true. In Seconds |  
 | **`JOIN_AFTER_START`** | *Boolean*     | `false`       | Allow players to join the ride when it's already started.             | 
 | **`JOIN_BY_CART`**  | *Boolean*        | `false`       | Allows players to join the ride by clicking one of it's seats.        |
 | **`EXIT_TELEPORT`** | *Boolean*        | `true`        | Set to false to have players exit at their seat position, rather than teleporting to the exit. |
