@@ -49,6 +49,12 @@ Setting types:
 | **`START_COMMAND_PER_PLAYER`** | *Boolean* | `false`     | Enables sending one end command for each rider, rather than just one when the ride ends. |
 | **`END_COMMAND`** | *String* | None | Sets a command to be run once the ride ends/is stopped. Use `{name}` for a rider's name *if per-player is enabled*. Don't include the `/`. Create command aliases in Bukkit's commands.yml if you need to run more than one command. |
 | **`END_COMMAND_PER_PLAYER`** | *Boolean* | `false`     | Enables sending one end command for each rider, rather than just one when the ride ends. |
+
+#### Queue Options
+| Setting Name                | Type         | Default Value | Description                                                           |
+|-----------------------------|--------------|---------------|-----------------------------------------------------------------------|
+| **`QUEUE_TELEPORT`**        | *Boolean*    | `false`       | Whether riders should be teleported to a specific location when joining the queue for a ride. This will also mean they will be teleported to the ride exit if they leave the queue.   |
+| **`QUEUE_LOCATION`**        | *Location*   |               | The location to teleport queuing players to if `QUEUE_TELEPORT` is enabled. |
  
 #### Seat Models
 | Setting Name                | Type         | Default Value | Description                                                           |
