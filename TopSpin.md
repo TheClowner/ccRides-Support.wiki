@@ -48,12 +48,12 @@ Setting types:
 |---------------------|--------------------------------|
 | **`SEQUENCE`**      | `[0.35:lock:50],[-0.6:lock:110],[0.0:swing:60],[0.5:swing:140],[-0.0:swing:60],[-0.7:lock:60],[-1.0:1.0:25],[0.0:1.0:80],[-0.8:1.0:80],[-0.8:swing:40],[0.0:swing:150],[0.4:lock:60],[0.05:lock:80],[swing:swing:320],[end:40]`  |
 
-**Sequence options**
+**Sequence options**    
 The sequence is split into steps, which each take the format: `[armSpeed:seatSpeed:time],[step2...],[...],[end:time]`   
-ArmSpeed and SeatSpeed are double values that are relative to the max speed settings, 1.0 putting the ride to that max speed. Negative values are supported. You can also use `lock` or `swing` in place of a speed to lock the arm/seats in place, or allow them to swing via gravity (pendulum style).
+ArmSpeed and SeatSpeed are double values that are relative to the max speed settings, 1.0 putting the ride to that max speed. Negative values are supported. You can also use `lock` or `swing` in place of a speed to lock the arm/seats in place, or allow them to swing via gravity (pendulum style).    
 Time is in server ticks. (20 = 1 second).    
 
-There is one special step `[end:time]` which will return the ride to it's level/loading position over the time specified. 
+There is one special step `[end:time]` which will return the ride to it's level/loading position over the time specified.    
 
 > **Note:** The default sequence takes up the entire command length, so for longer sequences you may need to enter them in the ride config. Rather than comma separation the config will have each step on a new line. The default sequence is shown below:
 > ```
