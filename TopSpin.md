@@ -56,7 +56,7 @@ Time is in server ticks. (20 = 1 second).
 There is one special step `[end:time]` which will return the ride to it's level/loading position over the time specified.    
 
 > **Note:** The default sequence takes up the entire command length, so for longer sequences you may need to enter them in the ride config. Rather than comma separation the config will have each step on a new line. The default sequence is shown below:
-> ```
+> ```YAML
 > TopSpin:
 >   Motion:
 >     sequence:
