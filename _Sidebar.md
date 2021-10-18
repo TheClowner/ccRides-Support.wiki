@@ -24,3 +24,4 @@ Ride Settings:
 * [Swing Ship](https://github.com/TheClowner/ccRides-Support/wiki/Swing-Ship)
 * [Star Flyer](https://github.com/TheClowner/ccRides-Support/wiki/Star-Flyer)
 * [Enterprise](https://github.com/TheClowner/ccRides-Support/wiki/Enterprise)
+* [TopSpin](https://github.com/TheClowner/ccRides-Support/wiki/TopSpin)
