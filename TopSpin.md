@@ -1,7 +1,4 @@
-> ### TopSpin ride is still in development!
-> You are not yet able to create the ride ingame.   
-> It will be released in v1.7.0.    
-> Thank you for your patience.   
+> Added in v1.7.0
 
 ![TopSpin Ride](https://clownercraft.net/static/images/ccRides/demo-gifs-v2/TopSpin.gif)
 [Demo Video (Youtube)](https://youtu.be/BoXNI2NFuNA)
