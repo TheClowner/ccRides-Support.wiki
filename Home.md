@@ -1,7 +1,12 @@
 # ccRides
 Premium Spigot Plugin to add Funfair / Theme Park / Carnival Rides to your minecraft server
 
-[Spigot Plugin Page](https://www.spigotmc.org/resources/ccrides.80364/)
+[Buy on Spigot](https://www.spigotmc.org/resources/ccrides.80364/)
+[Buy on MC-Market](https://www.mc-market.org/resources/16674/)
+
+**Support**    
+Support is only offered for Minecraft servers running 1.8.8 through 1.18, and only Spigot or Paper.   
+Other server forks are not supported.   
 
 **Originally built for the [Clownercraft Network](https://clownercraft.net/)**
 
