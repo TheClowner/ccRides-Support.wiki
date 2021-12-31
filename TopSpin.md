@@ -36,6 +36,7 @@ Setting types:
 | Setting Name        | Type             | Default Value | Description                                                           |
 |---------------------|------------------|---------------|-----------------------------------------------------------------------|
 | **`SHOW_ARMS`**     | *Boolean*        | `true`        | Enable or disable adding extra entities to represent the support arm. |
+| **`SHORT_ARMS`**    | *Boolean*        | `false`       | Halves the length of the arms, so they don't extend beyond the centre of rotation. |
 | **`ARM_MATERIAL`**  | *Material*       | `IRON_BLOCK`  | Change the item used to make up the arm.                              |
 | **`ARM_ENTITIES`**  | *Integer*        | `12`          | Sets how many entities to use along the arm. 2x `ARM_LENGTH` will prevent any gaps showing. |
 | **`ARM_CUSTOM_MODEL_DATA`** | *Integer* | `0`          | Sets the custom model data (1.14+) or durability value (1.13 only) for using a custom model as the arm entities. [See the custom models wiki page for details on creating a resource pack.](https://github.com/TheClowner/ccRides-Support/wiki/Custom-Models) |
