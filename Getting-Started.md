@@ -21,8 +21,7 @@ Available types are [CAROUSEL](https://github.com/TheClowner/ccRides-Support/wik
 
 2. **Set the base location of the ride with either**     
     - **`/rideadm <rideName> setting BASE_LOCATION`** to set to your current position.
-    - **`/rideadm <rideName> setting BASE_LOCATION <x> <y> <z>`** to set to exact coordinates.
-    
+    - **`/rideadm <rideName> setting BASE_LOCATION [worldName] <x> <y> <z>`** to set to exact coordinates. *(World name is optional)*
     
     > The base location defines where in the world this ride will be, generally it is in the middle of the ride.   
     > To be centred on a block, coordinates should end with .5, ie `10.5 25 22.5`.   
