@@ -21,7 +21,8 @@ Available types are [CAROUSEL](https://github.com/TheClowner/ccRides-Support/wik
 
 2. **Set the base location of the ride with either**     
     - **`/rideadm <rideName> setting BASE_LOCATION`** to set to your current position.
-    - **`/rideadm <rideName> setting BASE_LOCATION [worldName] <x> <y> <z>`** to set to exact coordinates. *(World name is optional)*
+    - **`/rideadm <rideName> setting BASE_LOCATION [worldName] <x> <y> <z>`** to set to exact coordinates.   
+    *(World name is optional)*
     
     > The base location defines where in the world this ride will be, generally it is in the middle of the ride.   
     > To be centred on a block, coordinates should end with .5, ie `10.5 25 22.5`.   
@@ -29,7 +30,7 @@ Available types are [CAROUSEL](https://github.com/TheClowner/ccRides-Support/wik
 
 3. **Set the Exit Location of the ride with either**
     * `/rideadm <rideName> setting EXIT_LOCATION` to set to your current position.
-    * `/rideadm <rideName> setting EXIT_LOCATION <x> <y> <z>` to set to exact coordinates. 
+    * `/rideadm <rideName> setting EXIT_LOCATION [worldName] <x> <y> <z>` to set to exact coordinates. 
     > This is the location players will be teleported to after the ride ends (or if they exit with `/ride exit`)
 
 4. **Enable the ride with `/rideadm <rideName> enable`**
