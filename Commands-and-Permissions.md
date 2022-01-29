@@ -24,6 +24,7 @@ Aliases: `/rideadmin` `/rideadm`
 Arguments: `<required>` `[optional]`
 
 ## General Admin Commands
+All admin commands should work from console, as well as ingame.
 
 #### `/rideadm help`
 Show the admin help
@@ -79,12 +80,17 @@ Enable or Disable a ride.
 #### `/rideadm <ridename> setting <settingName> [value]`  
 Change a single ride setting.  
 The available settings change for each ride type, see their wiki pages for details.  
+> Note: for location settings (ie. `BASE_LOCATION`, `EXIT_LOCATION` and `QUEUE_LOCATION`) the value can be either:
+> - **Blank**: Uses your current location *(player only)*
+> - **`<x> <y> <z>`**: Uses the specified coordinates in the world you're in *(player only)*
+> - **`<WorldName> <x> <y> <z>`**: Uses the specified coords in the given world.
+> Coordinates may need to end `.5` to be in the centre of a block
 
 #### `/rideadm <ridename> ejectPlayer <playerName>`  
 Forcefully eject a player from a ride. End commands will not be run for players that are ejected this way.    
 
-#### `/ride <ridename> <all | playerName>`
-Force all players, or a single player to ride a ride.  
+#### `/rideadm <ridename> addPlayer <playerName>`  
+Forcefully add a player to a ride.
 Does not override permissions & cost, so only players who have permission and can afford the ride will be added.   
 
 ## Permissions List
