@@ -18,13 +18,13 @@ Arguments: `<required>` `[optional]`
 
 # Admin Commands
 **All admin commands require the `ccrides.admin` permission**
+They all work from console, as well as ingame.
 
 Aliases: `/rideadmin` `/rideadm`
 
 Arguments: `<required>` `[optional]`
 
 ## General Admin Commands
-All admin commands should work from console, as well as ingame.
 
 #### `/rideadm help`
 Show the admin help
