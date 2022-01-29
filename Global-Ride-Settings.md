@@ -21,7 +21,7 @@ Setting types:
 `Boolean` = true/false  
 `Material` = [Valid Block Material Name](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)    
 `Entity Type` = [Valid Entity Type Name](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html)    
-`Location` = In-game coordinates   
+`Location` = In-game coordinates
 > Leaving the value blank uses your current location, otherwise use the syntax `[worldName] <x> <y> <z>`   
 
 ## Ride Settings
