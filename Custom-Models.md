@@ -57,7 +57,7 @@ Example Item File (wood_hoe.json):
 
 ## Adding models to a ride
 
-To get this to show up on a ride, set the following settings with `/rideadm [ridename] settings ...`   
+To get this to show up on a ride, set the following settings with `/rideadm [ridename] setting ...`   
 `CUSTOM_MODEL_ENABLED` - set this to true to make it use custom models.   
 `CUSTOM_MODEL_MATERIAL` - the item to use.   
 `CUSTOM_MODEL_DATA` - the custom data set in the resource pack.  
