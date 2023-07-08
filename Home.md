@@ -5,8 +5,10 @@ Premium Spigot Plugin to add Funfair / Theme Park / Carnival Rides to your minec
 [Buy on BuiltByBit (formerly MC-Market)](https://builtbybit.com/resources/ccrides-working-theme-park-flat-rides.16674/)
 
 **Support**    
-Support is only offered for Minecraft servers running 1.8.8 through 1.19.4, and only Spigot or Paper.   
-Other server forks are not supported.   
+Support is only offered for Minecraft servers running 1.8.8 through 1.20.1, and only Spigot or Paper.   
+Other server forks are not officially supported.   
+
+Folia support is planned, but not yet available.   
 
 **Originally built for the [Clownercraft Network](https://clownercraft.net/)**
 
