@@ -3,7 +3,6 @@
 ## General Configuration
 There are a few settings you'll need to check in the plugin's main config.yml before you get started
 * If you run on **MC 1.12.2 or older** please set `forceUpdateLocations:` to `true`
-* If you use ClearLag please set `Integrations.Clearlag` to `true`
 * If you wish to use Vault (charge money for rides) please set `Integrations.Vault` to `true`
 
 ## Permissions
