@@ -1,4 +1,4 @@
-![ccRides - Working Theme Park Flatrides](https://clownercraft.net/static/images/ccRides/ccRides-mainBanner.png)
+![ccRides - Working Theme Park Flatrides](https://clownercraft.net/static/images/ccRides/ccRides-mainBanner-transparent.png)
 Premium Spigot/Paper Plugin to add Funfair / Theme Park / Carnival Rides to your minecraft server
 
 [Buy on SpigotMC](https://www.spigotmc.org/resources/ccrides.80364/) • 
