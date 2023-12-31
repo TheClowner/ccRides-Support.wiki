@@ -6,7 +6,7 @@ Premium Spigot/Paper Plugin to add Funfair / Theme Park / Carnival Rides to your
 [Buy on PolyMart](https://polymart.org/resource/ccrides-working-funfair-rides.4501)
 
 **Support**    
-Support is only offered for Minecraft servers running 1.8.8 through 1.20.1, and only Spigot or Paper.   
+Support is only offered for Minecraft servers running 1.8.8 through 1.20.4, and only Spigot or Paper.   
 Other server forks are not officially supported.   
 
 Folia support is planned, but not yet available.   
@@ -19,6 +19,10 @@ Folia support is planned, but not yet available.
 - [Commands and Permissions](https://github.com/TheClowner/ccRides-Support/wiki/Commands-and-Permissions)
 - [Custom Models](https://github.com/TheClowner/ccRides-Support/wiki/Custom-Models)   
 - [Fast Passes and Queues](https://github.com/TheClowner/ccRides-Support/wiki/Fast-Passes-and-Queues)
+
+## Developer
+- [Developer API](https://github.com/TheClowner/ccRides-Support/wiki/Developer-API)
+- [API JavaDocs](https://docs.clownercraft.net/ccRides-API/index.html)
 
 ## Ride Types and Settings:
 - [**Global Ride Settings**](https://github.com/TheClowner/ccRides-Support/wiki/Global-Ride-Settings)
