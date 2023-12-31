@@ -17,7 +17,8 @@ There are two main ways to interact with the API:
 ## Adding ccRides to your project
 
 You will need to download the API jar and add it as a library to your project
-Maven:
+
+
 ```xml
 <dependencies>
     <dependency>
