@@ -3,8 +3,8 @@
 
 ccRides implements a basic developer API that allows you to interact with the rides.
 
-[Full JavaDocs](https://docs.clownercraft.net/ccRides-API/)
-[API Jar Download](https://docs.clownercraft.net/ccRides-API-BETA-0.1.jar)
+[Full JavaDocs](https://docs.clownercraft.net/ccRides-API/)   
+[API Jar Download](https://docs.clownercraft.net/ccRides-API-BETA-0.1.jar)   
 
 It is expected that this API will be expanded and added to in the future,   
 please let me know any specific requests you have on the [support discord](https://discord.gg/zr5jStNQAn). 
