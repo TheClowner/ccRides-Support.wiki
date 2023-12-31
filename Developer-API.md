@@ -1,7 +1,8 @@
 # Developer API
 > Added in v1.8.0
 
-ccRides implements a basic developer API that allows you to interact with the rides.
+ccRides implements a basic developer API that allows you to interact with the rides.   
+**This API is still in beta! Please submit any issues you have, or any suggestions/requests on the issue tracker!**.  
 
 [Full JavaDocs](https://docs.clownercraft.net/ccRides-API/)   
 [API Jar Download](https://docs.clownercraft.net/ccRides-API-BETA-0.1.jar)   
