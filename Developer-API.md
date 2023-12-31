@@ -4,6 +4,7 @@
 ccRides implements a basic developer API that allows you to interact with the rides.
 
 [Full JavaDocs](https://docs.clownercraft.net/ccRides-API/)
+[API Jar Download](https://docs.clownercraft.net/ccRides-API-BETA-0.1.jar)
 
 It is expected that this API will be expanded and added to in the future,   
 please let me know any specific requests you have on the [support discord](https://discord.gg/zr5jStNQAn). 
@@ -14,20 +15,15 @@ There are two main ways to interact with the API:
 
 ## Adding ccRides to your project
 
+You will need to download the API jar and add it as a library to your project
 Maven:
 ```xml
-<repositories>
-    <repository>
-        <id>ccDev-repo</id>
-        <url>TBC</url>
-    </repository>
-</repositories>
-
 <dependencies>
     <dependency>
         <groupId>net.clownercraft</groupId>
         <artifactId>ccRides-API</artifactId>
         <version>BETA-0.1</version>
+        <systemPath>/path/to/ccRides-API-BETA-0.1.jar</systemPath>
         <scope>provided</scope>
     </dependency>
 </dependencies>
@@ -45,8 +41,10 @@ You can then use `getApiVersion()` to verify the plugin is running a matching AP
 The latest API version is currently `BETA-0.1`
 
 ## Events
-ccRides includes 4 main events:
-- **RideEnterEvent** - called when a player gets onto a ride. 
+ccRides includes 5 main events:
+> You can listen for these events the same as with any bukkit event
+- **RideEnterEvent** - Called when a player gets onto a ride. 
+- **RideExitEvent** - Called when a player exits a ride. 
 - **RideCountdownStartEvent** - Called when a ride triggers it's automatic start countdown (ie. once there are enough players)
 - **RideStartEvent** - Called when a ride starts running
 - **RideStopEvent** - Called when a ride stops (for any reason)
