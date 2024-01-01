@@ -5,7 +5,7 @@ ccRides implements a basic developer API that allows you to interact with the ri
 **This API is still in beta! Please submit any issues you have, or any suggestions/requests on the issue tracker!**.  
 
 [Full JavaDocs](https://docs.clownercraft.net/ccRides-API/)   
-[API Jar Download](https://docs.clownercraft.net/ccRides-API-BETA-0.1.jar)   
+[API Jar Download](https://docs.clownercraft.net/ccRides-API-BETA-0.2.jar)   
 
 It is expected that this API will be expanded and added to in the future,   
 please let me know any specific requests you have on the [support discord](https://discord.gg/zr5jStNQAn). 
@@ -24,8 +24,8 @@ You will need to download the API jar and add it as a library to your project
     <dependency>
         <groupId>net.clownercraft</groupId>
         <artifactId>ccRides-API</artifactId>
-        <version>BETA-0.1</version>
-        <systemPath>/path/to/ccRides-API-BETA-0.1.jar</systemPath>
+        <version>BETA-0.2</version>
+        <systemPath>/path/to/ccRides-API-BETA-0.2.jar</systemPath>
         <scope>provided</scope>
     </dependency>
 </dependencies>
@@ -40,7 +40,7 @@ To get the ccRidesAPI class, use the static method `ccRidesAPI.getApi()`
 > NB: This method returns null if you don't have the ccRides plugin installed/running (or an older version of it)
 
 You can then use `getApiVersion()` to verify the plugin is running a matching API version.   
-The latest API version is currently `BETA-0.1`
+The latest API version is currently `BETA-0.2`
 
 ## Events
 ccRides includes 5 main events:
