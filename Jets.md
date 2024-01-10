@@ -51,6 +51,9 @@ Show/Hide the decorative banners (wings) on each seat.
 Default: `RED_BANNER`/`BLUE_BANNER`   
 The material to use for the decorative wings on each seat. Works best with Banners. 
 
+| Setting Name            | Type              | Default Value | Description                                                                  |
+|-|-|-|-|
+| **`ENDLESS_MODE`**  | *Boolean*        | `false`       | Forces the ride to run continuously, so players can ride as long as they want. **Make sure you have `LOCK_IN_CART` set to `false`, as well as `JOIN_AFTER_START` set to `true`!** |
 
 #### Decoration
 | Setting Name            | Type              | Default Value | Description                                                                  |
