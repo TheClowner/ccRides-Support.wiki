@@ -21,3 +21,5 @@ Setting types:
 | **`ACCELERATE_LENGTH`** | Double  | `0.3`     | The number of rotations to take to get up to speed, or to slow down at the end. |
 | **`SUB_SEATS`**   | Integer   | `4`           | The number of seats in each sub-ring. `CAPACITY` should be a multiple of this. |
 | **`RIDE_LENGTH`** | Integer   | `3`           | The length of the ride, in number of rotations. |
+| **`ENDLESS_MODE`**  | *Boolean*        | `false`       | Forces the ride to run continuously, so players can ride as long as they want. **Make sure you have `LOCK_IN_CART` set to `false`, as well as `JOIN_AFTER_START` set to `true`!** |
+
