@@ -19,6 +19,7 @@ Setting types:
 | **`ACCELERATE_LENGTH`** | *Double*     | `0.3`         | The number of rotations to take to get up to speed, or to slow down at the end. |
 | **`HEIGHT_VAR`**    | *Double*         | `0.5`         | The amount of +/- variation in height. 0 will keep the height static. |
 | **`HEIGHT_SPEED`**  | *Double*         | `2.5`         | The rate at which the height changes. 1 = a full sine wave every rotation. |
+| **`ENDLESS_MODE`**  | *Boolean*        | `false`       | Forces the ride to run continuously, so players can ride as long as they want. **Make sure you have `LOCK_IN_CART` set to false to not trap your players!** |
 
 #### Decoration Settings
 | Setting Name        | Type             | Default Value | Description                                                           |
