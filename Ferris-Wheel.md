@@ -20,3 +20,4 @@ Setting types:
 | **`AXIS`**            | *Boolean*        | `false`    | Define which direction the ride runs on, true for Z/Y, false for X/Y. |
 | **`CART_WIDTH`**      | *Integer*        | `2`        | The number of carts to place next to each other to form a single position. Effectively makes the ferris wheel wider. *NOTE: Ensure `CAPACITY` is divisible by `CART_WIDTH` to ensure every position has the same number of seats* |
 | **`INVERT_ROTATION`** | *Boolean*        | `false`    | Reverses the rotation direction of the ride. |
+| **`ENDLESS_MODE`**  | *Boolean*        | `false`       | Forces the ride to run continuously, so players can ride as long as they want. **Make sure you have `LOCK_IN_CART` set to `false`, as well as `JOIN_AFTER_START` set to `true`!** |
