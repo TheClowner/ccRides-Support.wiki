@@ -27,4 +27,4 @@ Ride Settings:
 * [Star Flyer](https://github.com/TheClowner/ccRides-Support/wiki/Star-Flyer)
 * [Enterprise](https://github.com/TheClowner/ccRides-Support/wiki/Enterprise)
 * [TopSpin](https://github.com/TheClowner/ccRides-Support/wiki/TopSpin)
-* [FlyingCarpet](https://github.com/TheClowner/ccRides-Support/wiki/Flying-Carpet)
+* [Flying Carpet](https://github.com/TheClowner/ccRides-Support/wiki/Flying-Carpet)
