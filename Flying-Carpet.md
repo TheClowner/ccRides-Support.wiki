@@ -58,7 +58,6 @@ There is one special step `[end:time]` which will return the ride to it's level/
 > ```YAML
 > FlyingCarpet:
 >   Sequence:
->   Sequence:
 >   - '[0.2:50]'
 >   - '[-0.3:90]'
 >   - '[0.4:110]'
