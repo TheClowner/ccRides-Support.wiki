@@ -1,3 +1,4 @@
+[Demo Video](https://youtu.be/z-xM4j6tT-0)
 A grid of seats on pivoting arms, the seats remain level while the ride whirls around.
 
 Setting types:  
