@@ -49,9 +49,9 @@ Setting types:
 | **`SEQUENCE`** | `[0.2:50],[-0.3:90],[0.4:110],[-0.5:120],[0.7:115],[0.3:35],[0.1:20],[1.0:261],[0.4:35],[0.0:100],[-0.4:40],[-1.0:240],[-0.4:35],[0.0:80],[0.1:20],[swing:210],[0.8:80],[swing:80],[-1.0:60],[swing:500],[end:120]` |
 
 **Sequence options**    
-The sequence is split into steps, which each take the format: `[rotateSpeed:time],[step2...],[...],[end:time]`   
-RotateSpeed is a value relative to the max speed setting, 1.0 putting the ride to max speed, 0.0 slowing the ride to a complete stop.   
-Negative values are supported. You can also use `swing` in place of a speed to allow the ride to swing via gravity (pendulum style).    
+The sequence is split into steps, which each take the format: `[RotateSpeed:Time],[step2...],[...],[end:time]`   
+RotateSpeed is relative to the max speed setting, 1.0 putting the ride to max speed, 0.0 slowing the ride to a complete stop. Negative values are supported.    
+You can also use `swing` in place of a speed to allow the ride to swing via gravity (pendulum style).    
 
 Time is in server ticks. (20 = 1 second).    
 
