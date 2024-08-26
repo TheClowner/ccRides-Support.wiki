@@ -1,4 +1,7 @@
-[Demo Video](https://youtu.be/z-xM4j6tT-0)
+> Added in 1.9.0
+
+[Demo Video (Youtube)](https://youtu.be/z-xM4j6tT-0)   
+
 A grid of seats on pivoting arms, the seats remain level while the ride whirls around.
 
 Setting types:  
