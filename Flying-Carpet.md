@@ -11,27 +11,74 @@ Setting types:
 
 #### Size & Seat Layout
 | Setting Name        | Type             | Default Value | Description                                                           |
-|---------------------|------------------|---------------|-----------------------------------------------------------------------|
-| **`RADIUS`**        | *Double, blocks* | `2.0`         | The radius of the ring of seats, in blocks.                           |
-| **`ARM_LENGTH`**    | *Double, blocks* | `10.0`        | The length of the rotating arm (between base location and the centre of the ring of seats). |
-| **`AXIS`**          | *Boolean*        | `false`       | Changes the main direction of the swinging between the x or z axis. False is along the z axis, True is along the x axis. |
+|---------------------|--------------------|---------------|-----------------------------------------------------------------------|
+| **`WIDTH`**         | *Double, blocks*   | `2.8`         | The width of the seating area, in blocks.                             |
+| **`DEPTH`**         | *Double, blocks*   | `7.5`         | The depthof the seating area, in blocks.                              |
+| **`PIVOT_HEIGHT`**  | *Double, blocks*   | `3.5`         | How far above the base location the ride's centre of rotation should be. |
+| **`SEATS_PER_ROW`** | *Integer*          | `4`           | Number of seats in each row.                                          |
+| **`NUMBER_ROWS`**   | *Integer*          | `7`           | Number of seats in each row. > Note: `CAPACITY` will need to be set independantly to match SEATS_PER_ROW x NUMBER_ROWS - these are used for calculating position, not the number of seats.                                    |
+| **`RIDE_ROTATION`** | *Integer, degrees* | `0`           | The overall rotation of the ride. Full rotation range is supported.   |
+| **`SEAT_ROTATION`** | *Integer, degrees* | `0`           | Additional rotation for the seats, relative to `RIDE_ROTATION`        |
+| **`ARM_LENGTH`**    | *Double, blocks*   | `4.35`        | The length of the rotating arm.                                       |
 
 #### Ride Motion
-| Setting Name        | Type             | Default Value | Description                                                           |
-|---------------------|------------------|---------------|-----------------------------------------------------------------------|
-| **`ROTATE_SEATS`**  | *Boolean*        | `false`       | Enables rotation of the seats.                                        |
-| **`ROTATE_TIME`**   | *Integer*        | `250`         | The time, in ticks, for a full rotation of the seats.                 |
-| **`SWING_ACCELERATION`** | *Double*    | `1.0`         | Adjusts the amount of power added to the swing at a time. Higher values = bigger swings. *`2.0` is enough to cause the pendulum to do a full inversion with all other settings at default.* |
-| **`SWING_FRICTION`** | *Double*        | `1.0`         | Adjusts how quickly the swinging slows down over time. Higher values = stops the ride sooner |
-| **`SWING_GRAVITY`** | *Double*         | `1.0`         | Adjusts the strength of gravity.                                      |
-| **`POWERED_SWINGS`** | *Integer*       | `10`          | The number of swings to apply the power boost for. After this the ride will begin to slow down and stop. |
+| Setting Name        | Type             | Default Value | Description                                                            |
+|---------------------|------------------|---------------|------------------------------------------------------------------------|
+| **`ACCELERATION`**  | *Double*         | `1.0`         | Adjusts how quickly the ride changes rotation speed.                   |
+| **`FRICTION`**      | *Double*         | `1.5`         | Adjusts how quickly the ride slows down when swinging. Higher values = stops the ride sooner |
+| **`GRAVITY`**       | *Double*         | `1.0`         | Adjusts the strength of gravity when swinging.                         |
+| **`MAX_ROTATE_SPEED`**| *Double*       | `4.0`         | Adjusts the maximum rotation speed of the ride (values in the sequence are relative to this).|
 
 #### Decoration
-| Setting Name        | Type             | Default Value | Description                                                           |
-|---------------------|------------------|---------------|-----------------------------------------------------------------------|
+| Setting Name        | Type             | Default Value | Description                                                            |
+|---------------------|------------------|---------------|------------------------------------------------------------------------|
 | **`SHOW_ARM`**      | *Boolean*        | `true`        | Enable or disable adding extra entities to represent the swinging arm. |
-| **`ARM_MATERIAL`**  | *Material*       | `IRON_BLOCK`  | Change the item used to make up the arm.                              |
-| **`ARM_ENTITIES`**  | *Integer*        | `20`          | Sets how many entities to use along the arm. 2x `ARM_LENGTH` will prevent any gaps showing. |
+| **`NUM_ARMS_LEFT`*  | *Integer*        | `2`           | How many arms to show on the LEFT side of the ride.                    |
+| **`NUM_ARMS_RIGHT`* | *Integer*        | `2`           | How many arms to show on the RIGHT side of the ride.                   |
+| **`ARM_OFFSET_A`**  | *Double, blocks* | `-0.7`        | Adjusts the position of the arms relative to the edge of the seating.  |
+| **`ARM_OFFSET_B`**  | *Double, blocks* | `0.7`         | Adjusts the position of the arms relative to the edge of the seating.  |
+| **`ARM_MATERIAL`**  | *Material*       | `IRON_BLOCK`  | Change the item used to make up the arm.                               |
+| **`ARM_ENTITIES`**  | *Integer*        | `8`           | Sets how many entities to use along the arm. 2x `ARM_LENGTH` will prevent any gaps showing. |
 | **`ARM_CUSTOM_MODEL_DATA`** | *Integer* | `0`          | Sets the custom model data (1.14+) or durability value (1.13 only) for using a custom model as the arm entities. [See the custom models wiki page for details on creating a resource pack.](https://github.com/TheClowner/ccRides-Support/wiki/Custom-Models) |
 
+#### Ride Sequence
+| Setting Name   | Default Value |
+|----------------|---------------|
+| **`SEQUENCE`** | `[0.2:50],[-0.3:90],[0.4:110],[-0.5:120],[0.7:115],[0.3:35],[0.1:20],[1.0:261],[0.4:35],[0.0:100],[-0.4:40],[-1.0:240],[-0.4:35],[0.0:80],[0.1:20],[swing:210],[0.8:80],[swing:80],[-1.0:60],[swing:500],[end:120]` |
+
+**Sequence options**    
+The sequence is split into steps, which each take the format: `[rotateSpeed:time],[step2...],[...],[end:time]`   
+RotateSpeed is a double values that are relative to the max speed settings, 1.0 putting the ride to that max speed. Negative values are supported. You can also use `swing` in place of a speed to allow the ride to swing via gravity (pendulum style).    
+
+Time is in server ticks. (20 = 1 second).    
+
+There is one special step `[end:time]` which will return the ride to it's level/loading position over the time specified.    
+
+> **Note:** The default sequence takes up the entire command length, so for longer sequences you may need to enter them in the ride config. Rather than comma separation the config will have each step on a new line. The default sequence is shown below:
+> ```YAML
+> FlyingCarpet:
+>   Sequence:
+>   Sequence:
+>   - '[0.2:50]'
+>   - '[-0.3:90]'
+>   - '[0.4:110]'
+>   - '[-0.5:120]'
+>   - '[0.7:115]'
+>   - '[0.3:35]'
+>   - '[0.1:20]'
+>   - '[1.0:261]'
+>   - '[0.4:35]'
+>   - '[0.0:100]'
+>   - '[-0.4:40]'
+>   - '[-1.0:240]'
+>   - '[-0.4:35]'
+>   - '[0.0:80]'
+>   - '[0.1:20]'
+>   - '[swing:210]'
+>   - '[0.8:80]'
+>   - '[swing:80]'
+>   - '[-1.0:60]'
+>   - '[swing:500]'
+>   - '[end:120]'
+> ```
   
