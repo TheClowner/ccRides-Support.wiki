@@ -16,11 +16,12 @@ Setting types:
 | **`DEPTH`**         | *Double, blocks*   | `7.5`         | The depthof the seating area, in blocks.                              |
 | **`PIVOT_HEIGHT`**  | *Double, blocks*   | `3.5`         | How far above the base location the ride's centre of rotation should be. |
 | **`SEATS_PER_ROW`** | *Integer*          | `4`           | Number of seats in each row.                                          |
-| **`NUMBER_ROWS`**   | *Integer*          | `7`           | Number of seats in each row.    
-> Note: `CAPACITY` will need to be set independently to match SEATS_PER_ROW x NUMBER_ROWS - these are used for calculating position, not the number of seats.                                    |
-| **`RIDE_ROTATION`** | *Integer, degrees* | `0`           | The overall rotation of the ride. Full 360° rotation range is supported.   |
+| **`NUMBER_ROWS`**   | *Integer*          | `7`           | Number of seats in each row.                                          |
+| **`RIDE_ROTATION`** | *Integer, degrees* | `0`           | The overall rotation of the ride. Full 360° rotation range is supported. |
 | **`SEAT_ROTATION`** | *Integer, degrees* | `0`           | Additional rotation for the seats, relative to `RIDE_ROTATION`        |
 | **`ARM_LENGTH`**    | *Double, blocks*   | `4.35`        | The length of the rotating arm.                                       |
+
+> Note: **`CAPACITY`** will need to be set independently to match `SEATS_PER_ROW` x `NUMBER_ROWS` - these are used for calculating positions, not the number of seats.
 
 #### Ride Motion
 | Setting Name        | Type             | Default Value | Description                                                            |
@@ -49,7 +50,8 @@ Setting types:
 
 **Sequence options**    
 The sequence is split into steps, which each take the format: `[rotateSpeed:time],[step2...],[...],[end:time]`   
-RotateSpeed is a double values that are relative to the max speed settings, 1.0 putting the ride to that max speed. Negative values are supported. You can also use `swing` in place of a speed to allow the ride to swing via gravity (pendulum style).    
+RotateSpeed is a value relative to the max speed setting, 1.0 putting the ride to max speed, 0.0 slowing the ride to a complete stop.   
+Negative values are supported. You can also use `swing` in place of a speed to allow the ride to swing via gravity (pendulum style).    
 
 Time is in server ticks. (20 = 1 second).    
 
