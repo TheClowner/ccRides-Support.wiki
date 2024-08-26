@@ -1,4 +1,4 @@
-> Added in 1.9.0
+> Added in v1.9.0
 
 [Demo Video (Youtube)](https://youtu.be/z-xM4j6tT-0)   
 
