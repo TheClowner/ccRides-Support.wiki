@@ -33,8 +33,8 @@ Setting types:
 | Setting Name        | Type             | Default Value | Description                                                            |
 |---------------------|------------------|---------------|------------------------------------------------------------------------|
 | **`SHOW_ARM`**      | *Boolean*        | `true`        | Enable or disable adding extra entities to represent the swinging arm. |
-| **`NUM_ARMS_LEFT`*  | *Integer*        | `2`           | How many arms to show on the LEFT side of the ride.                    |
-| **`NUM_ARMS_RIGHT`* | *Integer*        | `2`           | How many arms to show on the RIGHT side of the ride.                   |
+| **`NUM_ARMS_LEFT`** | *Integer*        | `2`           | How many arms to show on the LEFT side of the ride.                    |
+| **`NUM_ARMS_RIGHT`**| *Integer*        | `2`           | How many arms to show on the RIGHT side of the ride.                   |
 | **`ARM_OFFSET_A`**  | *Double, blocks* | `-0.7`        | Adjusts the position of the arms relative to the edge of the seating.  |
 | **`ARM_OFFSET_B`**  | *Double, blocks* | `0.7`         | Adjusts the position of the arms relative to the edge of the seating.  |
 | **`ARM_MATERIAL`**  | *Material*       | `IRON_BLOCK`  | Change the item used to make up the arm.                               |
