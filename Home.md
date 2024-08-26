@@ -2,11 +2,11 @@
 Premium Spigot/Paper Plugin to add Funfair / Theme Park / Carnival Rides to your minecraft server
 
 [Buy on SpigotMC](https://www.spigotmc.org/resources/ccrides.80364/) • 
-[Buy on BuiltByBit (formerly MC-Market)](https://builtbybit.com/resources/ccrides-working-theme-park-flat-rides.16674/) • 
+[Buy on BuiltByBit](https://builtbybit.com/resources/ccrides-working-theme-park-flat-rides.16674/) • 
 [Buy on PolyMart](https://polymart.org/resource/ccrides-working-funfair-rides.4501)
 
 **Support**    
-Support is only offered for Minecraft servers running 1.8.8 through 1.20.4, and only Spigot or Paper.   
+Support is only offered for Minecraft servers running 1.10.2 through 1.21.1, and only Spigot or Paper.   
 Other server forks are not officially supported.   
 
 Folia support is planned, but not yet available.   
@@ -37,3 +37,4 @@ Folia support is planned, but not yet available.
 - [Star Flyer](https://github.com/TheClowner/ccRides-Support/wiki/Star-Flyer)
 - [Enterprise](https://github.com/TheClowner/ccRides-Support/wiki/Enterprise)
 - [TopSpin](https://github.com/TheClowner/ccRides-Support/wiki/TopSpin)
+- [FlyingCarpet](https://github.com/TheClowner/ccRides-Support/wiki/Flying-Carpet)
