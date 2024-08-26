@@ -16,7 +16,7 @@ Setting types:
 | **`DEPTH`**         | *Double, blocks*   | `7.5`         | The depthof the seating area, in blocks.                              |
 | **`PIVOT_HEIGHT`**  | *Double, blocks*   | `3.5`         | How far above the base location the ride's centre of rotation should be. |
 | **`SEATS_PER_ROW`** | *Integer*          | `4`           | Number of seats in each row.                                          |
-| **`NUMBER_ROWS`**   | *Integer*          | `7`           | Number of seats in each row. > Note: `CAPACITY` will need to be set independently to match SEATS_PER_ROW x NUMBER_ROWS - these are used for calculating position, not the number of seats.                                    |
+| **`NUMBER_ROWS`**   | *Integer*          | `7`           | Number of seats in each row.    > Note: `CAPACITY` will need to be set independently to match SEATS_PER_ROW x NUMBER_ROWS - these are used for calculating position, not the number of seats.                                    |
 | **`RIDE_ROTATION`** | *Integer, degrees* | `0`           | The overall rotation of the ride. Full 360° rotation range is supported.   |
 | **`SEAT_ROTATION`** | *Integer, degrees* | `0`           | Additional rotation for the seats, relative to `RIDE_ROTATION`        |
 | **`ARM_LENGTH`**    | *Double, blocks*   | `4.35`        | The length of the rotating arm.                                       |
