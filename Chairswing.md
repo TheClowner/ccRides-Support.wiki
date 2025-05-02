@@ -21,6 +21,7 @@ Setting types:
 | Setting Name         | Type              | Default Value | Description                                                                  |
 |----------------------|-------------------|---------------|------------------------------------------------------------------------------|
 | **`ROTATE_SPEED`**   | *Integer*         | `150`         | The number of server ticks per rotation when the ride is up to speed. 20 ticks = 1 second |
+| **`INVERT_ROTATION`** | *Boolean*        | `false`       | Reverses the direction of rotation from Clockwise to Counter CW       |
 | **`RIDE_LENGTH`**    | *Integer*         | `6`           | The length of the ride, in number of rotations.                              |
 | **`ACCELERATE_LENGTH`** | *Double*       | `1.0`         | The number of rotations to take to get up to speed, or to slow down at the end. |
 
