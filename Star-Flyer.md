@@ -24,6 +24,7 @@ Setting types:
 | Setting Name          | Type               | Default Value | Description                                                 |
 |-----------------------|--------------------|---------------|-------------------------------------------------------------|
 | **`ROTATE_SPEED`**    | *Integer, Ticks*   | `80`          | The time taken for a full rotation (once up to speed).      |
+| **`INVERT_ROTATION`** | *Boolean*          | `false`       | Reverses the direction of rotation from Clockwise to Counter CW       |
 | **`SPIN_ACCELERATE_LENGTH`** | *Double*    | `0.6`         | How much of the height to travel while accelerating. *(1.0 would be the whole tower, 0.0 would immediately be at the top speed)* |
 | **`SPIN_DECELERATE_LENGTH`** | *Double*    | `0.8`         | How much of the height to travel while Decelerating. *(1.0 would be the whole tower, 0.0 would immediately be at the top speed)* |
 | **`MAX_SWING_ANGLE`** | *Double, Degrees*  | `45.0`        | The maximum angle the seats can swing out to.               |
