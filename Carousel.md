@@ -15,6 +15,7 @@ Setting types:
 |---------------------|------------------|---------------|-----------------------------------------------------------------------|
 | **`RADIUS`**        | *Double, blocks* | `5.0`         | The radius of the seats, in blocks.                                   |
 | **`ROTATE_SPEED`**  | *Integer, Ticks* | `250`         | The number of server ticks for a full rotation. 20 ticks = 1 second   |
+| **`INVERT_ROTATION`** | *Boolean*.     | `false`       | Reverses the direction of rotation from Clockwise to Counter CW       |
 | **`RIDE_LENGTH`**   | *Integer*        | `2`           | The length of the ride, in number of rotations.                       |
 | **`ACCELERATE_LENGTH`** | *Double*     | `0.3`         | The number of rotations to take to get up to speed, or to slow down at the end. |
 | **`HEIGHT_VAR`**    | *Double*         | `0.5`         | The amount of +/- variation in height. 0 will keep the height static. |
