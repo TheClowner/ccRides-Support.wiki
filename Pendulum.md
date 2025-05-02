@@ -23,6 +23,7 @@ Setting types:
 |---------------------|------------------|---------------|-----------------------------------------------------------------------|
 | **`ROTATE_SEATS`**  | *Boolean*        | `false`       | Enables rotation of the seats.                                        |
 | **`ROTATE_TIME`**   | *Integer*        | `250`         | The time, in ticks, for a full rotation of the seats.                 |
+| **`INVERT_ROTATION`** | *Boolean*      | `false`       | Reverses the direction of rotation from Clockwise to Counter CW       |
 | **`SWING_ACCELERATION`** | *Double*    | `1.0`         | Adjusts the amount of power added to the swing at a time. Higher values = bigger swings. *`2.0` is enough to cause the pendulum to do a full inversion with all other settings at default.* |
 | **`SWING_FRICTION`** | *Double*        | `1.0`         | Adjusts how quickly the swinging slows down over time. Higher values = stops the ride sooner |
 | **`SWING_GRAVITY`** | *Double*         | `1.0`         | Adjusts the strength of gravity.                                      |
