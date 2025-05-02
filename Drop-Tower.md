@@ -49,6 +49,7 @@ Setting types:
 | `10`               | Lower to 0% height, over the step time. (lowers at a constant speed, rather than accelerating)  |
 | `11`               | Free fall Drop to 25%. Time is ignored for this step.    |
 | `12`               | Free fall Drop to 50%. Time is ignored for this step.    |
+| `13`               | Start Rotation **Inverted** (`RING=true` only)           |
 | `0`                | Stop Ride.                                               |
 
 Some alternative sequence examples:
