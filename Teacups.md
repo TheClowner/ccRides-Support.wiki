@@ -18,6 +18,8 @@ Setting types:
 | **`SUB_RADIUS`**  | Double    | `1.75`        | The radius of each sub-ring of seats, in blocks.                       |
 | **`MAIN_ROTATE_SPEED`** | Integer | `300`     | The time to do one full rotation, in ticks. |
 | **`SUB_ROTATE_SPEED `** | Integer | `100`     | The time to do one rotation of a sub-ring, in ticks. |
+| **`INVERT_ROTATION`** | *Boolean*        | `false`       | Reverses the direction of rotation from Clockwise to Counter CW       |
+| **`INVERT_SUB_ROTATION`** | *Boolean*    | `false`       | Reverses the direction of sub-ring rotation.       |
 | **`ACCELERATE_LENGTH`** | Double  | `0.3`     | The number of rotations to take to get up to speed, or to slow down at the end. |
 | **`SUB_SEATS`**   | Integer   | `4`           | The number of seats in each sub-ring. `CAPACITY` should be a multiple of this. |
 | **`RIDE_LENGTH`** | Integer   | `3`           | The length of the ride, in number of rotations. |
