@@ -16,16 +16,23 @@ There are two main ways to interact with the API:
 
 ## Adding ccRides to your project
 
-You will need to download the API jar and add it as a library to your project
+You can add the API to your project as a Maven repo with [jitpack.io](https://jitpack.io/#TheClowner/ccRides-API/1.0)
 
+```xml
+<repositories>
+    <repository>
+        <id>jitpack.io</id>
+        <url>https://jitpack.io</url>
+    </repository>
+</repositories>
+```
 
 ```xml
 <dependencies>
     <dependency>
-        <groupId>net.clownercraft</groupId>
+        <groupId>com.github.TheClowner</groupId>
         <artifactId>ccRides-API</artifactId>
         <version>BETA-0.2</version>
-        <systemPath>/path/to/ccRides-API-BETA-0.2.jar</systemPath>
         <scope>provided</scope>
     </dependency>
 </dependencies>
