@@ -55,12 +55,10 @@ Example Item File (wood_hoe.json):
 }
 ```
 
-## Adding models to a ride
+## Adding them to a ride
+You can make any ride Entity into a custom model.
 
-To get this to show up on a ride, set the following settings with `/rideadm [ridename] setting ...`   
-`CUSTOM_MODEL_ENABLED` - set this to true to make it use custom models.   
-`CUSTOM_MODEL_MATERIAL` - the item to use.   
-`CUSTOM_MODEL_DATA` - the custom data set in the resource pack.  
-And then reload the ride with `/rideadm [ridename] reload`
-
-The ride will then spawn armour stands with the specified item instead of minecarts for the seats. 
+- Set the entity `TYPE` to either `ITEM_DISPLAY`
+> `/rideadm <rideName> entitySettings <entity> TYPE ITEM_DISPLAY`
+- Get an item with the model you wish to use 
+- Set the entity `ITEM_TYPE`, while holding your model in your **main hand**.
