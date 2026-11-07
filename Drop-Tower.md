@@ -1,12 +1,12 @@
 ![Drop Tower Ride](https://clownercraft.net/static/images/ccRides/droptower.gif)
 
-Creates a ring, or a row, of seats, which is then hoisted up a tower, then released to free fall. 
+Creates a ring, or a row, of seats, which is then hoisted up a tower, then released to free fall.
 
 Setting types:  
 `Integer` = a whole number  
 `Double` = a decimal Number  
 `Boolean` = true/false  
-`Location` = In-game coordinates  
+`Location` = In-game coordinates
 
 ## Ride Settings
 > Also see [Global Ride Settings](https://github.com/TheClowner/ccRides-Support/wiki/Global-Ride-Settings) for other settings.
@@ -61,13 +61,20 @@ Some alternative sequence examples:
 | `1:250,9:20,4:0,9:20,2:400,9:20,4:0,9:20,3:500,9:20,8:40,9:40,4:0,9:20,0:0` | Three drops, increasing in size. |
 | `6:0,3:900,9:450,10:900,9:20,5:0,9:20,0:0` | Slowly lift, hold and then lower, with constant rotation. Emulates an observation tower. |
 
-#### Legacy Settings (Before Version 1.6.1)
-> These options are not available in newer version of ccRides, as they **are replaced by the `SEQUENCE` option above.**
+#### Decoration Settings
+| Setting Name       | Type             | Default Value | Description                                                                             |
+|--------------------|------------------|---------------|-----------------------------------------------------------------------------------------|
+| **`SHOW_HOIST`**   | *Boolean*        | `false`       | Enables the `HOIST` entity type. Allowing you to add a model at the centre of the seats |
+| **`SHOW_POLE`**    | *Boolean*        | `false`       | Enables the `POLE` entity type. Allowing you to add a model at the center of the ride   |
+| **`POLE_ROTATES`** | *Boolean*        | `false`       | Sets whether the `POLE` entity rotates with the seats.                                  |
 
-| Setting Name        | Type             | Default Value | Description                                                           |
-|---------------------|------------------|---------------|-----------------------------------------------------------------------|
-| **`LIFT_TIME`**     | Integer          | `400`         | The time taken to lift the seats, in ticks.                           |
-| **`HOLD_TIME`**     | Integer          | `60`          | The amount of time to hold the seats at the highest point before releasing, in ticks. |
-| **`ROTATE_IN_LIFT`** | Boolean         | `false`       | Enables rotation while the seats are being lifted. |  
-| **`ROTATE_IN_HOLD`** | Boolean         | `false`       | Enables rotation while the seats are held seats before the drop. |
-| **`ROTATE_IN_DROP`** | Boolean         | `false`       | Enables rotation while the seats are falling. |
+### Entity Config
+Drop Tower has up to 3 entity categories, some are disabled by default, but give options to attach models to the ride.
+
+| Entity Name | Default Entity |                                                                                       |
+|-------------|----------------|---------------------------------------------------------------------------------------|
+| `SEAT`      | `MINECART`     | The entity used for the ride seats                                                    |
+| `POLE`      | `ITEM_DISPLAY` | Visual pole through centre of ride. Disabled by default                               |
+| `HOIST`     | `ITEM_DISPLAY` | Visual entity at the centre of the seats. Follows ride rotation. Disabled by default. |
+
+> On versions before 1.19.6 `ITEM_DISPLAY` entities would be replaced with invisible armor stands. 
