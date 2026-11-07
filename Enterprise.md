@@ -6,7 +6,7 @@ Setting types:
 `Integer` = a whole number  
 `Double` = a decimal Number  
 `Boolean` = true/false  
-`Location` = In-game coordinates  
+`Location` = In-game coordinates
 
 ## Ride Settings
 > Also see [Global Ride Settings](https://github.com/TheClowner/ccRides-Support/wiki/Global-Ride-Settings) for other settings.
@@ -28,24 +28,12 @@ Setting types:
 | **`ARM_MAX_ANGLE`** | *Double*         | `87.0`        | The highest angle the arm can be at. In Degrees. Default is nearly Vertical.      |
 | **`ARM_ANGLE_SPEED`** | *Double*       | `0.2`         | How quickly the arm changes angle, in degrees per tick.               |
 
-#### Decoration
-| Setting Name        | Type             | Default Value | Description                                                           |
-|---------------------|------------------|---------------|-----------------------------------------------------------------------|
-| **`SHOW_ARM`**      | *Boolean*        | `true`        | Enable or disable adding extra entities to represent the support arm. |
-| **`ARM_MATERIAL`**  | *Material*       | `IRON_BLOCK`  | Change the item used to make up the arm.                              |
-| **`ARM_ENTITIES`**  | *Integer*        | `20`          | Sets how many entities to use along the arm. 2x `ARM_LENGTH` will prevent any gaps showing. |
-| **`ARM_CUSTOM_MODEL_DATA`** | *Integer* | `0`          | Sets the custom model data (1.14+) or durability value (1.13 only) for using a custom model as the arm entities. |
-| **`SHOW_SPOKES`**      | *Boolean*        | `true`        | Enable or disable adding extra entities to represent the spokes of the wheel. |
-| **`SPOKES_MATERIAL`**  | *Material*       | `CHAIN` (1.16+) or `LEVER` | Change the item used to make up the spokes.                              |
-| **`SPOKES_ENTITIES`**  | *Integer*        | `20`          | Sets how many entities to use along each spoke. 2x `RADIUS` will prevent any gaps showing. |
-| **`SPOKES_CUSTOM_MODEL_DATA`** | *Integer* | `0`          | Sets the custom model data (1.14+) or durability value (1.13 only) for using a custom model as the spokes entities. [See the custom models wiki page for details on creating a resource pack.](https://github.com/TheClowner/ccRides-Support/wiki/Custom-Models) |
-
 #### Ride Sequence
 | Setting Name        | Default Value                  | Description                                                           |
 |---------------------|--------------------------------|-----------------------------------------------------------------------|
 | **`SEQUENCE`**      | `3:350,6:750,4:500,1:350,0:0`  | Defines the sequence of motion the ride follows. Steps are separated by commas, with each step having two parts: The type (see table below) and the time in ticks, separated by a colon. (type1:time1). |
 
-> Note: The sequence set target speeds and angle, which the ride will start accelerating/decelerating towards. The `ROTATE_ACCELERATION` and `ARM_ANGLE_SPEED` dictate how fast it moves towards those targets. 
+> Note: The sequence set target speeds and angle, which the ride will start accelerating/decelerating towards. The `ROTATE_ACCELERATION` and `ARM_ANGLE_SPEED` dictate how fast it moves towards those targets.
 > **Sequence time only defines when it moves to the next step, not how long it takes to do the current step.**
 
 | Sequence Step Type | Description                                              |
@@ -70,3 +58,29 @@ Some alternative sequence examples:
 | `3:0,6:1200,4:500,1:350,0:0`    | Accelerate rotation during lift phase.                   |
 | `3:350,6:500,9:800,4:500,1:350,0:0`  | Accelerate, lift, then reverse seat rotation before lowering. |
 | `6:450,3:500,4:500,1:350,0:0`  | Lift, then accelerate, then return to normal             |
+
+
+#### Decoration
+| Setting Name          | Type             | Default Value | Description                                                                                     |
+|-----------------------|------------------|---------------|-------------------------------------------------------------------------------------------------|
+| **`SHOW_ARM`**        | *Boolean*        | `true`        | Enables the `ARM` entity type. Adds multiple entities to create the 'arm' which raises the ride |
+| **`SHOW_SPOKES`**     | *Boolean*        | `true`        | Enables the `SPOKES` entity type. Adds multiple entities to create the 'spokes' of the wheel    |
+| **`SHOW_HUB`**        | *Boolean*        | `true`        | Enables the `HUB` entity type. Adds an entity in the centre of the wheel                        |
+| **`SHOW_WHEEL`**      | *Boolean*        | `false`       | Enables the `WHEEL` entity type. Adds multiple entities to form the outside of the wheel        |
+| **`ARM_ENTITIES`**    | *Integer*        | `12`          | Sets how many entities to use along the arm.                                                    |
+| **`SPOKES_ENTITIES`** | *Integer*        | `9`           | Sets how many entities to use along each spoke.                                                 |
+| **`WHEEL_ENTITIES`**  | *Integer*        | `20`          | Sets how many entities to use along the wheel outside.                                          |
+
+
+### Entity Config
+Enterprise has up to 5 entity categories, some are disabled by default, but give options to attach models to the ride.
+
+| Entity Name | Default Entity                |                                                                                             |
+|-------------|-------------------------------|---------------------------------------------------------------------------------------------|
+| `SEAT`      | `MINECART`                    | The entity used for the ride seats                                                          |
+| `ARM`       | `ITEM_DISPLAY` / `IRON_BLOCK` | Visual arm supporting the wheel.                                                            |
+| `SPOKES`    | `ITEM_DISPLAY` / `CHAIN`      | Visual spokes between the hub and seats.                                                    |
+| `HUB`       | `ITEM_DISPLAY` / `IRON_BLOCK` | Visual entity at the centre of the wheel. Follows ride rotation.                            |
+| `WHEEL`     | `ITEM_DISPLAY`                | Visual entities forming the edge of the wheel. Follows ride rotation. Disabled by default.  |
+
+> On versions before 1.19.6 `ITEM_DISPLAY` entities would be replaced with invisible armor stands.
