@@ -1,33 +1,35 @@
 ![ccRides - Working Theme Park Flatrides](https://clownercraft.net/static/images/ccRides/ccRides-mainBanner-transparent.png)
 Premium Spigot/Paper Plugin to add Funfair / Theme Park / Carnival Rides to your minecraft server
 
-[Buy on SpigotMC](https://www.spigotmc.org/resources/ccrides.80364/) • 
-[Buy on BuiltByBit](https://builtbybit.com/resources/ccrides-working-theme-park-flat-rides.16674/) • 
+[Buy on SpigotMC](https://www.spigotmc.org/resources/ccrides.80364/) •
+[Buy on BuiltByBit](https://builtbybit.com/resources/ccrides-working-theme-park-flat-rides.16674/) •
 [Buy on PolyMart](https://polymart.org/resource/ccrides-working-funfair-rides.4501)
 
-**Support**    
-Support is only offered for Minecraft servers running 1.10.2 through 1.21.1, and only Spigot or Paper.   
-Other server forks are not officially supported.   
+### Support
+Support is only offered for Minecraft servers running 1.13.2 through 26.3, and only Spigot or Paper.   
+Other server forks are not officially supported. Folia support is planned, but not yet available.
 
-Folia support is planned, but not yet available.   
+Please report any bugs you encounter as a [GitHub Issue](https://github.com/TheClowner/ccRides-Support/issues) or on the [Discord support server](https://discord.gg/zr5jStNQAn)
 
 **Originally built for the [Clownercraft Network](https://clownercraft.net/)**
 
-## Setup
+### ccRides Features
 - [**Getting Started Guide**](https://github.com/TheClowner/ccRides-Support/wiki/Getting-Started)
-- [PlaceholderAPI integration](https://github.com/TheClowner/ccRides-Support/wiki/Placeholders)
 - [Commands and Permissions](https://github.com/TheClowner/ccRides-Support/wiki/Commands-and-Permissions)
-- [Custom Models](https://github.com/TheClowner/ccRides-Support/wiki/Custom-Models)   
+- [Custom Models](https://github.com/TheClowner/ccRides-Support/wiki/Custom-Models)
 - [Fast Passes and Queues](https://github.com/TheClowner/ccRides-Support/wiki/Fast-Passes-and-Queues)
 
-## Developer
+### Integrations
+- [PlayerholderAPI Placeholders](https://github.com/TheClowner/ccRides-Support/wiki/Placeholders)
 - [Developer API](https://github.com/TheClowner/ccRides-Support/wiki/Developer-API)
 - [API JavaDocs](https://docs.clownercraft.net/ccRides-API/index.html)
 
-## Ride Types and Settings:
+### Ride Types and Settings:
 - [**Global Ride Settings**](https://github.com/TheClowner/ccRides-Support/wiki/Global-Ride-Settings)
-- [Carousel](https://github.com/TheClowner/ccRides-Support/wiki/Carousel) 
-- [Chairswing](https://github.com/TheClowner/ccRides-Support/wiki/Chairswing) 
+- [**Ride Entity Settings**](https://github.com/TheClowner/ccRides-Support/wiki/Ride-Entity-Settings)
+
+- [Carousel](https://github.com/TheClowner/ccRides-Support/wiki/Carousel)
+- [Chairswing](https://github.com/TheClowner/ccRides-Support/wiki/Chairswing)
 - [Ferris Wheel](https://github.com/TheClowner/ccRides-Support/wiki/Ferris-Wheel)
 - [Jets](https://github.com/TheClowner/ccRides-Support/wiki/Jets)
 - [Drop Tower](https://github.com/TheClowner/ccRides-Support/wiki/Drop-Tower)
