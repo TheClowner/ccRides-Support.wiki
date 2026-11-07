@@ -2,8 +2,6 @@ ccRides supports using custom item models for the seats of a ride, rather than a
 
 > **Support is not offered for creating models or resource packs**. I will only offer support on how it needs to be setup to work with ccRides!
 
-> **Please Note:** ccRides does not have any options to adjust the size or alignment of models, if your model is the wrong size, or in the wrong place, you'll need to adjust your model or resource pack. 
-
 To start using custom models, you'll first need to create a resource pack with some custom models in:
 
 ## Creating a resource pack
