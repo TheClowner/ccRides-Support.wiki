@@ -1,38 +1,40 @@
 # Global Ride Options
-These are settings that can be applied to all ride types. 
+These are settings that can be applied to all ride types.
 > Each ride has it's own unique settings as well, you can see those on their individual wiki pages:    
-> [Carousel](https://github.com/TheClowner/ccRides-Support/wiki/Carousel) • 
-[Chairswing](https://github.com/TheClowner/ccRides-Support/wiki/Chairswing) • 
-[Ferris Wheel](https://github.com/TheClowner/ccRides-Support/wiki/Ferris-Wheel) • 
-[Jets](https://github.com/TheClowner/ccRides-Support/wiki/Jets) • 
-[Drop Tower](https://github.com/TheClowner/ccRides-Support/wiki/Drop-Tower) • 
-[Teacups](https://github.com/TheClowner/ccRides-Support/wiki/Teacups) • 
-[Pendulum](https://github.com/TheClowner/ccRides-Support/wiki/Pendulum) • 
-[Swing Ship](https://github.com/TheClowner/ccRides-Support/wiki/Swing-Ship) • 
-[Star Flyer](https://github.com/TheClowner/ccRides-Support/wiki/Star-Flyer) • 
-[Enterprise](https://github.com/TheClowner/ccRides-Support/wiki/Enterprise) • 
+> [Carousel](https://github.com/TheClowner/ccRides-Support/wiki/Carousel) •
+[Chairswing](https://github.com/TheClowner/ccRides-Support/wiki/Chairswing) •
+[Ferris Wheel](https://github.com/TheClowner/ccRides-Support/wiki/Ferris-Wheel) •
+[Jets](https://github.com/TheClowner/ccRides-Support/wiki/Jets) •
+[Drop Tower](https://github.com/TheClowner/ccRides-Support/wiki/Drop-Tower) •
+[Teacups](https://github.com/TheClowner/ccRides-Support/wiki/Teacups) •
+[Pendulum](https://github.com/TheClowner/ccRides-Support/wiki/Pendulum) •
+[Swing Ship](https://github.com/TheClowner/ccRides-Support/wiki/Swing-Ship) •
+[Star Flyer](https://github.com/TheClowner/ccRides-Support/wiki/Star-Flyer) •
+[Enterprise](https://github.com/TheClowner/ccRides-Support/wiki/Enterprise) •
 [TopSpin](https://github.com/TheClowner/ccRides-Support/wiki/TopSpin)
+>
+> For entity configuration, see the [entity settings wiki page](https://github.com/TheClowner/ccRides-Support/wiki/Ride-Entity-Settings)   
+> For using custom models, see the [custom model wiki page](https://github.com/TheClowner/ccRides-Support/wiki/Custom-Models)
 
 Use **`/rideadm <ridename> setting <settingName> [value]`** in order to set these settings.
 
 Setting types:  
 `Integer` = a whole number, eg 6  
 `Double` = a decimal Number, eg 5.75  
-`Boolean` = true/false  
-`Material` = [Valid Block Material Name](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)    
-`Entity Type` = [Valid Entity Type Name](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html)    
+`Boolean` = true/false    
 `Location` = In-game coordinates
-> Leaving the value blank uses your current location, otherwise use the syntax `[worldName] <x> <y> <z>`   
+> Leaving the value blank for **Location** settings uses your current location, otherwise use the syntax `[worldName] <x> <y> <z>`
 
 ## Ride Settings
 #### General
-| Setting Name        | Type             | Default Value | Description                                                           |
-|---------------------|------------------|---------------|-----------------------------------------------------------------------|
-| **`BASE_LOCATION`** | *Location*       |               | The centre position of the ride.                                      | 
-| **`EXIT_LOCATION`** | *Location*       |               | The location riders are teleported to once the ride ends.             | 
-| **`CAPACITY`**      | *Integer*        | `10`          | The number of seats on the ride.                                      |
-| **`ENABLED`**       | *Boolean*        | `false`       | Whether the ride is enabled/disabled.                                 |
-| **`PRICE`**         | *Integer*        | `0`           | The cost to ride, set to 0 for free. *Must have vault linking enabled in config.yml to work.* |
+| Setting Name           | Type             | Default Value | Description                                                                                                                                                                                                            |
+|------------------------|------------------|---------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **`BASE_LOCATION`**    | *Location*       |               | The centre position of the ride.                                                                                                                                                                                       | 
+| **`EXIT_LOCATION`**    | *Location*       |               | The location riders are teleported to once the ride ends.                                                                                                                                                              | 
+| **`CAPACITY`**         | *Integer*        | `10`          | The number of seats on the ride.                                                                                                                                                                                       |
+| **`ENABLED`**          | *Boolean*        | `false`       | Whether the ride is enabled/disabled.                                                                                                                                                                                  |
+| **`PRICE`**            | *Integer*        | `0`           | The cost to ride, set to 0 for free. *Must have vault linking enabled in config.yml to work.*                                                                                                                          |
+| **`USE_PHANTOM_SEAT`** | *Boolean*        | `false`       | Whether the rider should mount the actual seat entity, or should we spawn a 'phantom' entity for them to ride. Allows you to reposition the rider relative to the seat entity by adjusting the `RIDER` entity settings |
 
 #### Ride Opration/Start/End
 | Setting Name        | Type             | Default Value | Description                                                           |
@@ -57,14 +59,3 @@ Setting types:
 |-----------------------------|--------------|---------------|-----------------------------------------------------------------------|
 | **`QUEUE_TELEPORT`**        | *Boolean*    | `false`       | Whether riders should be teleported to a specific location when joining the queue for a ride. This will also mean they will be teleported to the ride exit if they leave the queue.   |
 | **`QUEUE_LOCATION`**        | *Location*   |               | The location to teleport queuing players to if `QUEUE_TELEPORT` is enabled. |
- 
-#### Seat Models
-| Setting Name                | Type         | Default Value | Description                                                           |
-|-----------------------------|--------------|---------------|-----------------------------------------------------------------------|
-| **`SEAT_ENTITY_TYPE`**      | *Entity Type* | `MINECART`   | Changes the entity used as a ride's seat. [Must be a valid entity type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html). *This has no effect when custom models are enabled.*   |
-| **`SEAT_HEIGHT_ADJUST`**    | *Double*     | `0.0`         | Adjusts the height of the rider relative to the seat entity. *Does not currently apply for Minecart or Custom Model seats.* | 
-| **`CUSTOM_MODEL_ENABLED`**  | *Boolean*    | `false`       | Enable using custom item models from a resource pack for seats.       | 
-| **`CUSTOM_MODEL_MATERIAL`** | *Material*   | `GOLDEN_AXE`  | Sets the material used for the custom models. This must be a valid material name from the Spigot API. |   
-| **`CUSTOM_MODEL_DATA`**     | *Integer*    | `0`           | Sets the custom model data (1.14+) or durability value (1.13 only) for the custom model. |
-
-[See the custom models wiki page for details on creating a resource pack.](https://github.com/TheClowner/ccRides-Support/wiki/Custom-Models)
