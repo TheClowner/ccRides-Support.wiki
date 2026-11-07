@@ -1,6 +1,6 @@
 > Added in v1.9.0
 
-[Demo Video (Youtube)](https://youtu.be/z-xM4j6tT-0)   
+[Demo Video (Youtube)](https://youtu.be/z-xM4j6tT-0)
 
 A grid of seats on pivoting arms, the seats remain level while the ride whirls around.
 
@@ -8,7 +8,7 @@ Setting types:
 `Integer` = a whole number  
 `Double` = a decimal Number  
 `Boolean` = true/false  
-`Location` = In-game coordinates  
+`Location` = In-game coordinates
 
 ## Ride Settings
 > Also see [Global Ride Settings](https://github.com/TheClowner/ccRides-Support/wiki/Global-Ride-Settings) for other settings.
@@ -35,18 +35,6 @@ Setting types:
 | **`GRAVITY`**       | *Double*         | `1.0`         | Adjusts the strength of gravity when swinging.                         |
 | **`MAX_ROTATE_SPEED`**| *Double*       | `4.0`         | Adjusts the maximum rotation speed of the ride (values in the sequence are relative to this).|
 
-#### Decoration
-| Setting Name        | Type             | Default Value | Description                                                            |
-|---------------------|------------------|---------------|------------------------------------------------------------------------|
-| **`SHOW_ARMS`**     | *Boolean*        | `true`        | Enable or disable adding extra entities to represent the arms.         |
-| **`NUM_ARMS_LEFT`** | *Integer*        | `2`           | How many arms to show on the LEFT side of the ride.                    |
-| **`NUM_ARMS_RIGHT`**| *Integer*        | `2`           | How many arms to show on the RIGHT side of the ride.                   |
-| **`ARM_OFFSET_A`**  | *Double, blocks* | `-0.7`        | Adjusts the position of the arms relative to the edge of the seating.  |
-| **`ARM_OFFSET_B`**  | *Double, blocks* | `0.7`         | Adjusts the position of the arms relative to the edge of the seating.  |
-| **`ARM_MATERIAL`**  | *Material*       | `IRON_BLOCK`  | Change the item used to make up the arm.                               |
-| **`ARM_ENTITIES`**  | *Integer*        | `8`           | Sets how many entities to use along the arm. 2x `ARM_LENGTH` will prevent any gaps showing. |
-| **`ARM_CUSTOM_MODEL_DATA`** | *Integer* | `0`          | Sets the custom model data (1.14+) or durability value (1.13 only) for using a custom model as the arm entities. [See the custom models wiki page for details on creating a resource pack.](https://github.com/TheClowner/ccRides-Support/wiki/Custom-Models) |
-
 #### Ride Sequence
 | Setting Name   | Default Value |
 |----------------|---------------|
@@ -55,11 +43,11 @@ Setting types:
 **Sequence options**    
 The sequence is split into steps, which each take the format: `[RotateSpeed:Time],[step2...],[...],[end:time]`   
 RotateSpeed is relative to the max speed setting, 1.0 putting the ride to max speed, 0.0 slowing the ride to a complete stop. Negative values are supported.    
-You can also use `swing` in place of a speed to allow the ride to swing via gravity (pendulum style).    
+You can also use `swing` in place of a speed to allow the ride to swing via gravity (pendulum style).
 
-Time is in server ticks. (20 = 1 second).    
+Time is in server ticks. (20 = 1 second).
 
-There is one special step `[end:time]` which will return the ride to it's level/loading position over the time specified.    
+There is one special step `[end:time]` which will return the ride to it's level/loading position over the time specified.
 
 > **Note:** The default sequence takes up the entire command length, so for longer sequences you may need to enter them in the ride config. Rather than comma separation the config will have each step on a new line. The default sequence is shown below:
 > ```YAML
@@ -87,4 +75,32 @@ There is one special step `[end:time]` which will return the ride to it's level/
 >   - '[swing:500]'
 >   - '[end:120]'
 > ```
-  
+
+#### Decoration
+| Setting Name         | Type             | Default Value | Description                                                                                                       |
+|----------------------|------------------|---------------|-------------------------------------------------------------------------------------------------------------------|
+| **`SHOW_ARMS`**      | *Boolean*        | `true`        | Enables the `LEFT_ARM` and `RIGHT_ARM` entity types. Adds multiple entities to represent the ride's support arms. |
+| **`SHOW_CENTER`**    | *Boolean*        | `false`       | Enables the `CENTER` entity type. Allowing you to add a model at the center of the seats.                         |
+| **`SHOW_FRONT`**     | *Boolean*        | `false`       | Enables the `FRONT` entity type. Allowing you to add a model at the front of the seats.                           |
+| **`SHOW_REAR`**      | *Boolean*        | `false`       | Enables the `REAR` entity type. Allowing you to add a model at the rear of the seats.                             |
+| **`SHOW_SEAT_ROW`**  | *Boolean*        | `false`       | Enables the `SEAT_ROW` entity type. Allowing you to add a model to each row of seats.                             |
+| **`NUM_ARMS_LEFT`**  | *Integer*        | `2`           | How many arms to show on the LEFT side of the ride.                                                               |
+| **`NUM_ARMS_RIGHT`** | *Integer*        | `2`           | How many arms to show on the RIGHT side of the ride.                                                              |
+| **`ARM_OFFSET_A`**   | *Double, blocks* | `-0.7`        | Adjusts the position of the arms relative to the edge of the seating.                                             |
+| **`ARM_OFFSET_B`**   | *Double, blocks* | `0.7`         | Adjusts the position of the arms relative to the edge of the seating.                                             |
+| **`ARM_ENTITIES`**   | *Integer*        | `8`           | Sets how many entities to use along the arm. 2x `ARM_LENGTH` will prevent any gaps showing.                       |
+
+### Entity Config
+Flying Carpet has up to 7 entity categories, some are disabled by default, but give options to attach models to the ride.
+
+| Entity Name | Default Entity                |                                                                                             |
+|-------------|-------------------------------|---------------------------------------------------------------------------------------------|
+| `SEAT`      | `MINECART`                    | The entity used for the ride seats                                                          |
+| `LEFT_ARM`  | `ITEM_DISPLAY` / `IRON_BLOCK` | Visual support arm(s) on the left side of the ride. By default 8 items used per position.   |
+| `RIGHT_ARM` | `ITEM_DISPLAY` / `IRON_BLOCK` | Visual support arm(s) on the right side of the ride. By default 8 items used per position.  |
+| `CENTER`    | `ITEM_DISPLAY`                | Visual center of the seats area for the ride. Disabled by default.                          |
+| `SEAT_ROW`  | `ITEM_DISPLAY`                | Visual entity under each row of seats. Disabled by default.                                 |
+| `FRONT`     | `ITEM_DISPLAY`                | Visual entity at the front of the seats. Disabled by default.                               |
+| `REAR`      | `ITEM_DISPLAY`                | Visual entity at the rear of the seats. Disabled by default.                                |
+
+> On versions before 1.19.6 `ITEM_DISPLAY` entities would be replaced with invisible armor stands.
